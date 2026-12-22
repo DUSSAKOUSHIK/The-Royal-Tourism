@@ -246,4 +246,6 @@ app.use((e, req, res, _next) => {
   res.status(code).type('html').send('<!doctype html><meta name="viewport" content="width=device-width"><title>Something went wrong</title><body style="font:18px/1.5 sans-serif;padding:15vh 8vw;color:#2e1029"><h1>Something went wrong on our side</h1><p>Please try again, or call <a href="tel:+918977008007">+91 89770 08007</a>.</p>')
 })
 if (!existsSync(join(ROOT, 'dist/client/index.html'))) throw Error('Run "npm run build" first')
-app.listen(PORT, () => console.log(`The Royal Tourism is running on port ${PORT}, data in ${store.kind}, photos in ${media.kind}${INDEX ? '' : ' (hidden from search engines until ALLOW_INDEXING=1)'}`))
+if (!process.env.VERCEL) app.listen(PORT, () => console.log(`The Royal Tourism is running on port ${PORT}, data in ${store.kind}, photos in ${media.kind}${INDEX ? '' : ' (hidden from search engines until ALLOW_INDEXING=1)'}`))
+
+export default app
