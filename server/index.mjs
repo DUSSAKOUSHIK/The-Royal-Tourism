@@ -9,7 +9,8 @@ import { openStore } from './store.mjs'
 import { DEST_SHAPE, PACK_SHAPE, SITE as DEFAULTS, complete, conform, okPhoto, paths, render, seoFor } from '../dist/server/entry-server.js'
 
 const ROOT = resolve(import.meta.dirname, '..')
-const DATA = resolve(process.env.DATA_DIR ?? join(ROOT, 'data'))
+// Vercel's code folder is read-only, so fall back to its temporary folder there.
+const DATA = resolve(process.env.DATA_DIR ?? (process.env.VERCEL ? '/tmp/data' : join(ROOT, 'data')))
 const SITE = (process.env.SITE_URL ?? 'https://theroyaltourism.in').replace(/\/$/, '')
 const PORT = Number(process.env.PORT ?? 3000)
 const HASH = process.env.ADMIN_PASSWORD_HASH ?? ''
