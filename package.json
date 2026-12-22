@@ -1,0 +1,39 @@
+{
+  "name": "royal-tourism",
+  "version": "1.0.0",
+  "description": "The Royal Tourism website",
+  "scripts": {
+    "dev": "npm run build && node --watch server/index.mjs",
+    "build": "vite build --outDir dist/client && vite build --ssr src/entry-server.tsx --outDir dist/server",
+    "preview:build": "VITE_PREVIEW=1 vite build --outDir dist/preview",
+    "start": "node server/index.mjs",
+    "typecheck": "tsc --noEmit",
+    "password": "node scripts/password.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/albert-sans": "^5.3.1",
+    "@fontsource/marcellus": "^5.3.1",
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
+    "nodemailer": "^10.6.7",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  }
+}

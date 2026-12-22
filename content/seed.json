@@ -1,0 +1,2208 @@
+{
+ "destinations": [
+  {
+   "slug": "royal-goa",
+   "kind": "domestic",
+   "name": "Goa",
+   "tagline": "Where Dreams Meet Tropical Reality",
+   "about": "Discover the tropical paradise of Goa, where golden beaches, vibrant nightlife, and rich cultural heritage come together to create the perfect getaway. From relaxing on sun-kissed shores and exploring ancient forts to immersing in vibrant markets and indulging in local seafood, Goa offers an unforgettable escape filled with adventure, relaxation, and excitement.",
+   "months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "daysMin": 3,
+   "daysMax": 5,
+   "gateway": "Dabolim (GOI) or Mopa (GOX) airport",
+   "hero": "gp3",
+   "see": [
+    {
+     "name": "Palolem Beach",
+     "text": "Palolem Beach is a serene crescent-shaped beach in South Goa, known for its tranquil waters and vibrant nightlife. Ideal for kayaking, dolphin-watching, and unwinding in beachside shacks.",
+     "photo": "gp1"
+    },
+    {
+     "name": "Chapora Fort",
+     "text": "Famous for its stunning view of Vagator Beach, Chapora Fort is a historic site that gained popularity after its feature in Bollywood movies. Perfect for watching sunsets and soaking in Goa's history.",
+     "photo": null
+    },
+    {
+     "name": "Basilica of Bom Jesus",
+     "text": "A UNESCO World Heritage Site, this 16th-century church in Old Goa houses the mortal remains of St. Francis Xavier. Its baroque architecture and spiritual ambiance attract tourists and pilgrims alike.",
+     "photo": "gp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Baga Beach",
+     "text": "Water sports by day, beach shacks by night."
+    },
+    {
+     "name": "Old Goa",
+     "text": "Grand churches from the Portuguese period."
+    },
+    {
+     "name": "Palolem",
+     "text": "Kayaking and quiet water in the south."
+    }
+   ],
+   "eat": "Fish curry rice, prawn balchao and bebinca, the layered coconut dessert.",
+   "interests": [
+    "Beach",
+    "Couples",
+    "Weekend"
+   ]
+  },
+  {
+   "slug": "royal-kerala",
+   "kind": "domestic",
+   "name": "Kerala",
+   "tagline": "Experience Kerala’s serene backwaters, lush green hills, and timeless traditions.",
+   "about": "Kerala, \"God’s Own Country,\" mesmerizes with its serene backwaters, lush greenery, and golden beaches. Experience the tranquility of houseboat rides in Alleppey, the charm of Munnar’s tea gardens, and the traditional culture in Cochin. A destination for nature lovers and peace seekers.",
+   "months": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "daysMin": 5,
+   "daysMax": 7,
+   "gateway": "Kochi airport (COK)",
+   "hero": "kp1",
+   "see": [
+    {
+     "name": "Alleppey backwaters",
+     "text": "Drift past villages and palm-lined canals on a houseboat.",
+     "photo": "kp1"
+    },
+    {
+     "name": "Munnar tea hills",
+     "text": "Rolling tea estates, misty valleys and waterfalls at cool altitude.",
+     "photo": "kp2"
+    },
+    {
+     "name": "Kovalam",
+     "text": "Crescent beaches and a red-and-white lighthouse near Thiruvananthapuram.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "Alleppey houseboat cruise",
+     "text": "Glide through Kerala's peaceful backwaters on a houseboat, surrounded by coconut trees and tranquil waters."
+    },
+    {
+     "name": "Munnar tea-estate walk",
+     "text": "Walk through lush tea plantations in Munnar and enjoy the aroma of freshly brewed tea."
+    },
+    {
+     "name": "Periyar wildlife, Thekkady",
+     "text": "Explore Kerala's wildlife at Periyar Sanctuary and spot elephants, birds, and lush greenery."
+    }
+   ],
+   "eat": "Appam with stew, karimeen pollichathu and a full sadya on a banana leaf.",
+   "interests": [
+    "Hills",
+    "Beach",
+    "Couples",
+    "Family"
+   ]
+  },
+  {
+   "slug": "royal-himachal-pradesh",
+   "kind": "domestic",
+   "name": "Himachal Pradesh",
+   "tagline": "Explore Himachal’s snowy peaks, charming villages, and adventure trails.",
+   "about": "Himachal Pradesh is a paradise for nature and adventure enthusiasts. Explore Shimla’s colonial charm, Manali’s snow-capped mountains, and Dharamshala’s spiritual vibe. Whether trekking in Kasol or paragliding in Bir, Himachal is a haven for thrill-seekers.",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    10,
+    12,
+    1
+   ],
+   "daysMin": 6,
+   "daysMax": 8,
+   "gateway": "Chandigarh airport (IXC), then by road; Kullu (KUU) for Manali",
+   "hero": "hpp2",
+   "see": [
+    {
+     "name": "Manali",
+     "text": "A perfect blend of natural beauty and adventure, Manali offers a range of activities against a backdrop of majestic mountains.",
+     "photo": "hpp1"
+    },
+    {
+     "name": "Shimla",
+     "text": "Shimla, with its colonial architecture, scenic views, and pleasant climate, has been a favorite hill station for decades.",
+     "photo": "hpp2"
+    },
+    {
+     "name": "Spiti Valley",
+     "text": "Experience the raw, unspoiled beauty of Spiti Valley, with its rugged landscapes, ancient monasteries, and unique Tibetan culture.",
+     "photo": "hpp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Manali trekking",
+     "text": "Explore the serene and scenic trekking trails of Manali, offering the perfect blend of nature and adventure."
+    },
+    {
+     "name": "Bir-Billing paragliding",
+     "text": "Fly through the skies and enjoy unparalleled aerial views of the stunning Himalayan landscape in Bir-Billing."
+    },
+    {
+     "name": "Solang Valley skiing",
+     "text": "Experience the thrill of skiing in Solang Valley, a paradise for adventure enthusiasts in the heart of Himachal Pradesh."
+    }
+   ],
+   "eat": "Siddu with ghee, a festive dham and Kangra-style madra.",
+   "interests": [
+    "Hills",
+    "Snow",
+    "Couples",
+    "Family"
+   ]
+  },
+  {
+   "slug": "royal-jammu-kashmir",
+   "kind": "domestic",
+   "name": "Jammu & Kashmir",
+   "tagline": "Witness Kashmir’s enchanting lakes, meadows, and unmatched beauty.",
+   "about": "Known as \"Paradise on Earth,\" Jammu & Kashmir enchants with its breathtaking beauty. Cruise on the Dal Lake in Srinagar, ski in Gulmarg, or marvel at the vibrant tulip gardens. It’s a perfect destination for nature lovers and adventure seekers.",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    1,
+    2
+   ],
+   "daysMin": 5,
+   "daysMax": 7,
+   "gateway": "Srinagar airport (SXR)",
+   "hero": "jkp2",
+   "see": [
+    {
+     "name": "Dal Lake",
+     "text": "Known for its beautiful houseboats and vibrant Shikara rides, Dal Lake offers a glimpse of paradise in the heart of Srinagar.",
+     "photo": "jkp1"
+    },
+    {
+     "name": "Gulmarg",
+     "text": "Famous for its snow-covered slopes, Gulmarg is a favorite winter destination for skiing, snowboarding, and trekking.",
+     "photo": "jkp2"
+    },
+    {
+     "name": "Vaishno Devi Temple",
+     "text": "Situated in the Trikuta Mountains, the Vaishno Devi temple is one of the most revered pilgrimage sites in India.",
+     "photo": "jkp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Shikara ride on Dal Lake",
+     "text": "A slow boat ride past houseboats and floating gardens."
+    },
+    {
+     "name": "Meadow walks",
+     "text": "Easy trails and longer treks around Pahalgam and Sonamarg."
+    },
+    {
+     "name": "Skiing in Gulmarg",
+     "text": "Snow from December to March, with a gondola up the mountain."
+    }
+   ],
+   "eat": "Rogan josh, yakhni, Kashmiri pulao and a cup of kahwa.",
+   "interests": [
+    "Hills",
+    "Snow",
+    "Couples",
+    "Family",
+    "Pilgrimage"
+   ]
+  },
+  {
+   "slug": "royal-ladakh",
+   "kind": "domestic",
+   "name": "Ladakh",
+   "tagline": "Feel the thrill of Ladakh’s rugged mountains, monasteries, and pristine lakes.",
+   "about": "Ladakh is a land of stark beauty and spiritual calm. Ride along the world’s highest motorable roads, camp by Pangong Lake, or visit ancient monasteries like Hemis. Ladakh offers unmatched experiences for adventurers and explorers.",
+   "months": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "daysMin": 6,
+   "daysMax": 8,
+   "gateway": "Leh airport (IXL)",
+   "hero": "lp1",
+   "see": [
+    {
+     "name": "Pangong Lake",
+     "text": "Famous for its changing shades of blue, Pangong Lake is a must-visit for nature lovers.",
+     "photo": "lp1"
+    },
+    {
+     "name": "Nubra Valley",
+     "text": "Explore sand dunes and double-humped camels in the stunning Nubra Valley.",
+     "photo": null
+    },
+    {
+     "name": "Magnetic Hill",
+     "text": "Witness the wonder of Magnetic Hill, where vehicles seemingly move uphill on their own.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "Khardung La",
+     "text": "Ride or drive one of the world’s highest motorable passes."
+    },
+    {
+     "name": "Pangong Lake",
+     "text": "Stay beside the lake as its blues change through the day."
+    },
+    {
+     "name": "Zanskar rafting",
+     "text": "Raft a canyon river in the summer months."
+    }
+   ],
+   "eat": "Thukpa, momos and skyu, the hand-rolled pasta cooked with vegetables.",
+   "interests": [
+    "Hills",
+    "Adventure",
+    "Groups"
+   ]
+  },
+  {
+   "slug": "royal-delhi-agra-jaipur",
+   "kind": "domestic",
+   "name": "Delhi, Agra & Jaipur",
+   "tagline": "Journey through history, architecture, and culture across India’s iconic cities.",
+   "about": "The Golden Triangle takes you on a journey through India’s vibrant past. Visit Delhi’s bustling bazaars, the iconic Taj Mahal in Agra, and Jaipur’s majestic forts and palaces. A quintessential Indian experience for culture and history lovers.",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "daysMin": 5,
+   "daysMax": 6,
+   "gateway": "Delhi airport (DEL)",
+   "hero": "dajp2",
+   "see": [
+    {
+     "name": "Red Fort (Delhi)",
+     "text": "Discover the grandeur of this UNESCO World Heritage Site, standing tall as a symbol of India’s history.",
+     "photo": "dajp1"
+    },
+    {
+     "name": "Taj Mahal (Agra)",
+     "text": "Marvel at the world’s most iconic monument, a breathtaking tribute to eternal love.",
+     "photo": "dajp2"
+    },
+    {
+     "name": "Hawa Mahal (Jaipur)",
+     "text": "Admire the stunning pink façade of Jaipur's most recognizable architectural wonder.",
+     "photo": "dajp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Old Delhi on foot",
+     "text": "Explore Chandni Chowk's bustling markets and discover the historical charm of Old Delhi."
+    },
+    {
+     "name": "Sunrise at the Taj Mahal",
+     "text": "Experience the magical sunrise over the majestic Taj Mahal, a wonder of the world."
+    },
+    {
+     "name": "Jaipur balloon ride",
+     "text": "Soar above Jaipur's palaces and forts for breathtaking panoramic views."
+    }
+   ],
+   "eat": "Stuffed paranthas in Old Delhi, petha in Agra and dal baati churma in Jaipur.",
+   "interests": [
+    "Heritage",
+    "Family"
+   ]
+  },
+  {
+   "slug": "royal-rajasthan",
+   "kind": "domestic",
+   "name": "Rajasthan",
+   "tagline": "Explore Rajasthan’s majestic forts, palaces, and rich cultural heritage.",
+   "about": "Rajasthan is a royal tapestry of culture and history. Explore the pink city of Jaipur, the blue city of Jodhpur, and the golden dunes of Jaisalmer. With its regal palaces, bustling bazaars, and camel safaris, Rajasthan is India’s crown jewel.",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "daysMin": 6,
+   "daysMax": 8,
+   "gateway": "Jaipur (JAI), Udaipur (UDR) or Jodhpur (JDH) airport",
+   "hero": "rp2",
+   "see": [
+    {
+     "name": "Amber Fort (Jaipur)",
+     "text": "Explore the majestic Amber Fort, a stunning blend of Rajput architecture and scenic beauty.",
+     "photo": "rp1"
+    },
+    {
+     "name": "City Palace (Udaipur)",
+     "text": "Discover the beauty of this royal palace overlooking the tranquil waters of Lake Pichola.",
+     "photo": "rp2"
+    },
+    {
+     "name": "Mehrangarh Fort (Jodhpur)",
+     "text": "Marvel at the grandeur of Mehrangarh Fort, towering above Jodhpur’s iconic blue houses.",
+     "photo": "rp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Jaisalmer camel safari",
+     "text": "Experience the charm of the Thar Desert as you ride camels across golden dunes."
+    },
+    {
+     "name": "Lake Pichola by boat",
+     "text": "Glide through the picturesque Lake Pichola, surrounded by palaces and hills."
+    },
+    {
+     "name": "Pushkar balloon ride",
+     "text": "Soar above Pushkar and witness its beautiful landscapes and cultural vibrance."
+    }
+   ],
+   "eat": "Laal maas, dal baati churma and ghevar.",
+   "interests": [
+    "Heritage",
+    "Family",
+    "Couples"
+   ]
+  },
+  {
+   "slug": "royal-coorg",
+   "kind": "domestic",
+   "name": "Coorg",
+   "tagline": "Escape to Coorg’s lush coffee plantations, misty hills, and tranquil retreats.",
+   "about": "Nestled in the Western Ghats of Karnataka, Coorg, also known as Kodagu, is a paradise for nature lovers and adventure enthusiasts. Renowned for its sprawling coffee plantations, lush greenery, and misty landscapes, Coorg offers a serene escape from the chaos of urban life.",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "daysMin": 3,
+   "daysMax": 4,
+   "gateway": "Mysuru by rail or Kannur airport (CNN), then by road",
+   "hero": "coo2",
+   "see": [
+    {
+     "name": "Abbey Falls",
+     "text": "Witness the cascading beauty of Abbey Falls amidst lush greenery.",
+     "photo": "coop1"
+    },
+    {
+     "name": "Raja’s Seat",
+     "text": "Enjoy panoramic views of Coorg’s hills and valleys, especially at sunset.",
+     "photo": "coop2"
+    },
+    {
+     "name": "Nisargadhama",
+     "text": "Discover a serene island retreat with Palm Trees.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "Coffee estate tour",
+     "text": "Explore lush plantations and learn the art of coffee cultivation."
+    },
+    {
+     "name": "Barapole River rafting",
+     "text": "Enjoy an exhilarating river rafting experience surrounded by lush landscapes."
+    },
+    {
+     "name": "Trek to Coorg’s highest peak",
+     "text": "Embark on an adventurous trek to the highest peak in Coorg with breathtaking views."
+    }
+   ],
+   "eat": "Pandi curry with kadambuttu rice balls, and coffee from the estate you slept on.",
+   "interests": [
+    "Hills",
+    "Couples",
+    "Weekend"
+   ]
+  },
+  {
+   "slug": "royal-andaman",
+   "kind": "domestic",
+   "name": "Andaman Islands",
+   "tagline": "Relax in Andaman’s crystal-clear waters, coral reefs, and pristine beaches.",
+   "about": "The Andaman Islands are a haven for beach lovers and adventure seekers. Snorkel in the crystal-clear waters of Havelock Island, explore Ross Island’s historic ruins, or simply relax on Radhanagar Beach. A destination for ultimate serenity and adventure.",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "daysMin": 5,
+   "daysMax": 7,
+   "gateway": "Port Blair airport (IXZ)",
+   "hero": "andp1",
+   "see": [
+    {
+     "name": "Radhanagar Beach",
+     "text": "White sand and clear water on Havelock Island, known for its sunsets.",
+     "photo": "andp1"
+    },
+    {
+     "name": "Cellular Jail",
+     "text": "The colonial prison in Port Blair, now a national memorial to the freedom movement.",
+     "photo": "andp2"
+    },
+    {
+     "name": "Ross Island",
+     "text": "Ruins of the old British headquarters, slowly being reclaimed by the forest.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "Scuba at Havelock",
+     "text": "Explore the vibrant underwater world and coral reefs of the Andaman Sea."
+    },
+    {
+     "name": "Snorkelling over coral",
+     "text": "Witness the magic of colorful fish and coral gardens just beneath the surface."
+    },
+    {
+     "name": "Sea walk at Elephant Beach",
+     "text": "Experience a unique underwater stroll among tropical marine life and clear waters."
+    }
+   ],
+   "eat": "Grilled fish, coconut prawn curry and fresh tender coconut.",
+   "interests": [
+    "Beach",
+    "Couples",
+    "Family",
+    "Adventure"
+   ]
+  },
+  {
+   "slug": "royal-kodaikanal",
+   "kind": "domestic",
+   "name": "Kodaikanal",
+   "tagline": "Find peace amidst Kodaikanal’s misty hills, serene lakes, and forests.",
+   "about": "Kodaikanal, the \"Princess of Hill Stations,\" is a perfect blend of misty mountains and lush valleys. Take a serene boat ride in Kodai Lake, trek through Coaker’s Walk, or explore the stunning Pillar Rocks. A peaceful retreat for nature lovers.",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "daysMin": 3,
+   "daysMax": 4,
+   "gateway": "Madurai airport (IXM), then by road",
+   "hero": "kkp2",
+   "see": [
+    {
+     "name": "Kodaikanal Lake",
+     "text": "Relax by the shimmering waters or row a boat on this star-shaped, iconic lake.",
+     "photo": null
+    },
+    {
+     "name": "Pillar Rocks",
+     "text": "Marvel at the towering cliffs that pierce through the clouds and create a surreal view.",
+     "photo": "kkp2"
+    },
+    {
+     "name": "Silver Cascade Falls",
+     "text": "Experience the beauty of cascading water surrounded by lush greenery and fresh mountain air.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "Boating on Kodaikanal Lake",
+     "text": "Enjoy serene boating experiences on the iconic star-shaped lake surrounded by lush hills."
+    },
+    {
+     "name": "Hill treks",
+     "text": "Trek through picturesque trails leading to panoramic views of Kodaikanal’s valleys."
+    },
+    {
+     "name": "Coaker’s Walk",
+     "text": "A peaceful walkway offering mesmerizing views of misty mountains and the valley below."
+    }
+   ],
+   "eat": "Homemade chocolate, fresh bakes and hot bread omelettes by the lake.",
+   "interests": [
+    "Hills",
+    "Couples",
+    "Weekend"
+   ]
+  },
+  {
+   "slug": "royal-mysore",
+   "kind": "domestic",
+   "name": "Mysore",
+   "tagline": "Uncover Mysore’s royal palaces, vibrant traditions, and timeless charm.",
+   "about": "Mysore is a cultural gem of South India, known for its royal heritage. Visit the magnificent Mysore Palace, enjoy the grandeur of the Dasara Festival, and shop for silk sarees. A city where tradition meets modernity.",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "daysMin": 2,
+   "daysMax": 3,
+   "gateway": "Mysuru by rail, or Bengaluru airport (BLR) and by road",
+   "hero": "msp1",
+   "see": [
+    {
+     "name": "Mysore Palace",
+     "text": "Experience the grandeur of this magnificent palace lit up with thousands of lights.",
+     "photo": "msp1"
+    },
+    {
+     "name": "Brindavan Gardens",
+     "text": "Stroll through landscaped gardens and enjoy the enchanting musical fountain show.",
+     "photo": "msp2"
+    },
+    {
+     "name": "St. Philomena’s Church",
+     "text": "Admire the stunning architecture of this historic neo-Gothic church in Mysore.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "Mysore Palace tour",
+     "text": "Walk through the opulent halls of one of India’s most iconic royal residences."
+    },
+    {
+     "name": "Devaraja market",
+     "text": "Explore colorful stalls offering fresh flowers, Mysore silk, and aromatic spices."
+    },
+    {
+     "name": "Chamundi Hills trek",
+     "text": "Climb the sacred Chamundi Hills and enjoy panoramic views of Mysore city."
+    }
+   ],
+   "eat": "Mysore masala dosa, and Mysore pak from the city that invented it.",
+   "interests": [
+    "Heritage",
+    "Family",
+    "Weekend"
+   ]
+  },
+  {
+   "slug": "royal-ooty",
+   "kind": "domestic",
+   "name": "Ooty",
+   "tagline": "Enjoy Ooty’s charming hills, blooming gardens, and colonial architecture.",
+   "about": "Nestled in the Nilgiri Hills, Ooty is a picture-perfect hill station. Stroll through its lush botanical gardens, take a ride on the toy train, or visit the stunning tea plantations. Ooty’s charm is timeless and inviting.",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10,
+    11
+   ],
+   "daysMin": 3,
+   "daysMax": 5,
+   "gateway": "Coimbatore airport (CJB), then by road",
+   "hero": "oo3",
+   "see": [
+    {
+     "name": "Botanical Gardens",
+     "text": "Stroll through a haven of exotic plants and vibrant flowers in Ooty's famous garden.",
+     "photo": "oop1"
+    },
+    {
+     "name": "Emerald Lake",
+     "text": "Escape to the tranquil beauty of this pristine lake surrounded by lush greenery.",
+     "photo": "oop2"
+    },
+    {
+     "name": "Tea Gardens",
+     "text": "Wander through sprawling tea plantations and savor the aroma of freshly plucked leaves.",
+     "photo": "oop3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Nilgiri mountain railway",
+     "text": "Experience a picturesque train ride through misty hills and lush green valleys."
+    },
+    {
+     "name": "Ooty Lake boating",
+     "text": "Glide through the tranquil waters of Ooty Lake surrounded by the Nilgiris."
+    },
+    {
+     "name": "Doddabetta peak",
+     "text": "Hike up to the highest peak in the Nilgiris and soak in breathtaking panoramic views."
+    }
+   ],
+   "eat": "Ooty varkey, homemade chocolate and Nilgiri tea.",
+   "interests": [
+    "Hills",
+    "Couples",
+    "Family",
+    "Weekend"
+   ]
+  },
+  {
+   "slug": "royal-wayanad",
+   "kind": "domestic",
+   "name": "Wayanad",
+   "tagline": "Escape to the lush green hills and rejuvenate amidst untouched beauty and cultural charm.",
+   "about": "Nestled in the lush Western Ghats of Kerala, Wayanad is a haven for nature enthusiasts and adventure seekers. This serene district is known for its mist-clad mountains, sprawling tea plantations, dense forests, and ancient caves. A land of natural beauty and vibrant traditions, Wayanad offers a perfect blend of tranquility and excitement, from trekking to wildlife spotting. Discover its waterfalls, spice-scented breezes, and rustic charm.",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "daysMin": 3,
+   "daysMax": 4,
+   "gateway": "Kozhikode airport (CCJ), then by road",
+   "hero": "wayp2",
+   "see": [
+    {
+     "name": "Meenmutty Waterfalls",
+     "text": "A spectacular three-tiered waterfall amidst dense forests.",
+     "photo": "wayp1"
+    },
+    {
+     "name": "Banasura Sagar Dam",
+     "text": "A serene spot perfect for nature walks and boating.",
+     "photo": "wayp2"
+    },
+    {
+     "name": "Wayanad Wildlife Sanctuary",
+     "text": "Witness exotic wildlife in their natural habitat.",
+     "photo": "wayp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Edakkal Caves",
+     "text": "Discover ancient petroglyphs that date back thousands of years in these mystical caves."
+    },
+    {
+     "name": "Banasura Sagar boating",
+     "text": "Enjoy peaceful boating in India's largest earth dam amidst picturesque scenery."
+    },
+    {
+     "name": "Chembra Peak trekking",
+     "text": "Challenge yourself with a trek to the heart-shaped lake, surrounded by breathtaking views."
+    }
+   ],
+   "eat": "Malabar biryani, puttu with kadala curry, and appam with stew.",
+   "interests": [
+    "Hills",
+    "Adventure",
+    "Weekend"
+   ]
+  },
+  {
+   "slug": "royal-amritsar",
+   "kind": "domestic",
+   "name": "Amritsar",
+   "tagline": "Dive into a rich tapestry of history, devotion, and culinary delights.",
+   "about": "Amritsar, the cultural and spiritual epicenter of Punjab, is a city of immense historical significance and deep devotion. Famous for the Golden Temple, the city reflects the Sikh community's values of service, equality, and resilience. From the Wagah Border ceremony to the poignant Jallianwala Bagh memorial, Amritsar captivates travelers with its rich past. Known for its vibrant bazaars and mouthwatering Punjabi cuisine, Amritsar offers a unique blend of spirituality, history, and cultural vibrancy.",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "daysMin": 2,
+   "daysMax": 3,
+   "gateway": "Amritsar airport (ATQ)",
+   "hero": "amp1",
+   "see": [
+    {
+     "name": "Golden Temple",
+     "text": "The heart of Sikhism, radiating peace and grandeur.",
+     "photo": "amp1"
+    },
+    {
+     "name": "Jallianwala Bagh",
+     "text": "A historic memorial symbolizing India's struggle for independence.",
+     "photo": "amp2"
+    },
+    {
+     "name": "Partition Museum",
+     "text": "An archive of stories and artifacts from the Partition era.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "Golden Temple",
+     "text": "Witness the architectural beauty and serene spirituality of the Harmandir Sahib."
+    },
+    {
+     "name": "Wagah Border ceremony",
+     "text": "Feel the patriotic fervor at this grand flag-lowering event."
+    },
+    {
+     "name": "Old city heritage walk",
+     "text": "Explore the old city's vibrant streets, filled with stories of the past and local crafts."
+    }
+   ],
+   "eat": "Amritsari kulcha with chole, thick lassi, and sarson da saag in winter.",
+   "interests": [
+    "Pilgrimage",
+    "Heritage",
+    "Family"
+   ]
+  },
+  {
+   "slug": "royal-darjeeling-gangtok",
+   "kind": "domestic",
+   "name": "Darjeeling & Gangtok",
+   "tagline": "A journey through serene tea gardens and the majestic Himalayan peaks.",
+   "about": "Nestled in the lap of the Eastern Himalayas, Darjeeling and Gangtok are a harmonious blend of natural beauty, culture, and adventure. Darjeeling, famously known as the \"Queen of the Hills,\" enchants visitors with its verdant tea gardens, the iconic Toy Train, and breathtaking views of Kanchenjunga. Gangtok, the capital of Sikkim, offers a gateway to the mystical Buddhist monasteries, high-altitude lakes, and unparalleled mountain landscapes. Together, they promise an unforgettable escape into tranquility and charm.",
+   "months": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "daysMin": 6,
+   "daysMax": 7,
+   "gateway": "Bagdogra airport (IXB), then by road",
+   "hero": "dgp2",
+   "see": [
+    {
+     "name": "Tiger Hill",
+     "text": "Witness a spellbinding sunrise over Mount Kanchenjunga.",
+     "photo": null
+    },
+    {
+     "name": "Tea Garden",
+     "text": "A serene tea garden in Darjeeling, where terraced fields stretch across the hillside, bathed in mist.",
+     "photo": "dgp2"
+    },
+    {
+     "name": "Waterfall",
+     "text": "A breathtaking waterfall cascading down the rugged hills of Darjeeling.",
+     "photo": "dgp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Himalayan toy train",
+     "text": "Experience the UNESCO World Heritage Darjeeling Himalayan Railway."
+    },
+    {
+     "name": "Tea-garden views",
+     "text": "A panoramic view of lush, rolling hills adorned with vibrant green tea plantations in Darjeeling."
+    },
+    {
+     "name": "Tsomgo Lake",
+     "text": "Explore the high-altitude lake surrounded by stunning vistas."
+    }
+   ],
+   "eat": "Thukpa, momos, churpi cheese and first-flush Darjeeling tea.",
+   "interests": [
+    "Hills",
+    "Family",
+    "Couples"
+   ]
+  },
+  {
+   "slug": "royal-tirupati",
+   "kind": "domestic",
+   "name": "Tirupati",
+   "tagline": "Discover the sacred charm and timeless devotion at the abode of Lord Venkateswara.",
+   "about": "Tirupati, one of the most revered pilgrimage destinations in India, is nestled in the lush hills of Andhra Pradesh. Home to the sacred Tirumala Venkateswara Temple, this divine town attracts millions of devotees from around the world. The serene surroundings, ancient temples, and rich spiritual heritage make Tirupati a heavenly retreat for seekers of peace and devotion. Beyond its religious significance, Tirupati offers a serene ambiance and cultural richness that leaves visitors enchanted.",
+   "months": [
+    9,
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "daysMin": 1,
+   "daysMax": 3,
+   "gateway": "Tirupati airport (TIR) or by rail",
+   "hero": "tpp1",
+   "see": [
+    {
+     "name": "Tirumala Venkateswara Temple",
+     "text": "The hilltop temple of Lord Venkateswara, one of the most visited in the world.",
+     "photo": "tpp1"
+    },
+    {
+     "name": "Kapila Theertham",
+     "text": "A temple tank and waterfall at the foot of the Tirumala hills.",
+     "photo": null
+    },
+    {
+     "name": "Chandragiri Fort",
+     "text": "A Vijayanagara-era fort and palace a short drive from Tirupati.",
+     "photo": "tpp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Tirumala darshan",
+     "text": "Visit the temple of Lord Venkateswara with your timings planned ahead."
+    },
+    {
+     "name": "Alipiri path",
+     "text": "Walk the traditional stepped route up the hill."
+    },
+    {
+     "name": "Chandragiri Fort",
+     "text": "An easy half-day of Vijayanagara history."
+    }
+   ],
+   "eat": "The Tirupati laddu prasadam, and simple vegetarian South Indian meals.",
+   "interests": [
+    "Pilgrimage",
+    "Family",
+    "Weekend"
+   ]
+  },
+  {
+   "slug": "royal-shirdi",
+   "kind": "domestic",
+   "name": "Shirdi",
+   "tagline": "Experience faith, peace, and devotion in the sacred land of Shirdi.",
+   "about": "Shirdi, a serene town in Maharashtra, is a beacon of faith and devotion, known worldwide as the home of Sai Baba. This spiritual destination attracts pilgrims who come seeking blessings, peace, and solace. The iconic Sai Baba Temple stands at the heart of Shirdi, welcoming millions of devotees each year. Beyond its religious significance, Shirdi offers tranquil vibes, a glimpse into the life of Sai Baba, and a connection to his teachings of love and humility.",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "daysMin": 1,
+   "daysMax": 3,
+   "gateway": "Shirdi airport (SAG) or Sainagar Shirdi by rail",
+   "hero": "sp1",
+   "see": [
+    {
+     "name": "Sai Baba Temple",
+     "text": "The epicenter of Shirdi’s spiritual aura, visited by millions annually.",
+     "photo": "sp1"
+    },
+    {
+     "name": "Dwarkamai Mosque",
+     "text": "A sacred place where Sai Baba preached love and faith.",
+     "photo": null
+    },
+    {
+     "name": "Khandoba Mandir",
+     "text": "A historic temple associated with Sai Baba’s arrival in Shirdi.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "Sai Baba Temple",
+     "text": "Seek blessings at the revered shrine of Sai Baba."
+    },
+    {
+     "name": "Dwarkamai",
+     "text": "Witness the sacred mosque where Sai Baba spent much of his life."
+    },
+    {
+     "name": "Prayers at Chavadi",
+     "text": "Participate in the spiritual rituals at this historic resting place of Sai Baba."
+    }
+   ],
+   "eat": "Prasadalaya meals, pithla bhakri and Maharashtrian thalis.",
+   "interests": [
+    "Pilgrimage",
+    "Family",
+    "Weekend"
+   ]
+  },
+  {
+   "slug": "royal-mumbai",
+   "kind": "domestic",
+   "name": "Mumbai",
+   "tagline": "From cultural heritage to Bollywood dreams, Mumbai offers experiences like no other.",
+   "about": "Mumbai, the bustling metropolis on the western coast of India, is a city that never sleeps. Known as the \"City of Dreams,\" it’s home to Bollywood, iconic landmarks, and a rich cultural heritage. From the historic Gateway of India to the lively beaches of Juhu and Marine Drive, Mumbai offers an eclectic mix of tradition and modernity.",
+   "months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "daysMin": 2,
+   "daysMax": 4,
+   "gateway": "Mumbai airport (BOM)",
+   "hero": null,
+   "see": [
+    {
+     "name": "Gateway of India",
+     "text": "The harbour-front arch where ferries leave for Elephanta Island.",
+     "photo": null
+    },
+    {
+     "name": "Marine Drive",
+     "text": "The curved seafront promenade, best at dusk.",
+     "photo": null
+    },
+    {
+     "name": "Elephanta Caves",
+     "text": "Rock-cut Shiva temples on an island in the harbour.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "South Mumbai walk",
+     "text": "Colonial and Art Deco buildings on foot."
+    },
+    {
+     "name": "Film City tour",
+     "text": "See where Hindi cinema is made."
+    },
+    {
+     "name": "Elephanta ferry",
+     "text": "An hour across the harbour to the caves."
+    }
+   ],
+   "eat": "Vada pav, pav bhaji at the beach and Irani café bun maska.",
+   "interests": [
+    "Heritage",
+    "Family",
+    "Weekend"
+   ]
+  },
+  {
+   "slug": "royal-hyderabad",
+   "kind": "domestic",
+   "name": "Hyderabad",
+   "tagline": "Immerse yourself in the rich heritage, iconic landmarks, and vibrant culture of the City of Pearls.",
+   "about": "Hyderabad, known as the City of Pearls, is a perfect blend of history, culture, and modernity. With its iconic Charminar, bustling bazaars, and mouthwatering biryanis, Hyderabad offers an enchanting experience for travelers. Explore centuries-old heritage at the Golconda Fort, marvel at the grandeur of Chowmahalla Palace, and enjoy the serene beauty of Hussain Sagar Lake. From its rich Mughal influences to its IT hub, Hyderabad promises an unforgettable journey into its vibrant soul.",
+   "months": [
+    10,
+    11,
+    12,
+    1,
+    2
+   ],
+   "daysMin": 2,
+   "daysMax": 3,
+   "gateway": "Hyderabad airport (HYD)",
+   "hero": null,
+   "see": [
+    {
+     "name": "Charminar",
+     "text": "The four-minareted landmark at the heart of the old city.",
+     "photo": null
+    },
+    {
+     "name": "Golconda Fort",
+     "text": "A hill fort known for its acoustics and city views.",
+     "photo": null
+    },
+    {
+     "name": "Chowmahalla Palace",
+     "text": "The restored seat of the Nizams.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "Old city walk",
+     "text": "Charminar, Laad Bazaar bangles and Irani chai."
+    },
+    {
+     "name": "Golconda at sunset",
+     "text": "Climb the fort for the evening view."
+    },
+    {
+     "name": "Ramoji Film City",
+     "text": "A full day among film sets and gardens."
+    }
+   ],
+   "eat": "Hyderabadi dum biryani, haleem in season and Irani chai with Osmania biscuits.",
+   "interests": [
+    "Heritage",
+    "Family",
+    "Weekend"
+   ]
+  },
+  {
+   "slug": "royal-bali",
+   "kind": "international",
+   "name": "Bali",
+   "tagline": "Experience paradise with serene beaches, lush forests, and vibrant culture.",
+   "about": "Bali, the \"Island of the Gods,\" is famed for its breathtaking beaches, lush rice terraces, and spiritual temples. Enjoy thrilling water sports, rejuvenating yoga retreats, and cultural performances. Bali’s enchanting vibe makes it a favorite among travelers seeking adventure and serenity.",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "daysMin": 5,
+   "daysMax": 7,
+   "gateway": "Denpasar airport (DPS)",
+   "hero": "bap1",
+   "see": [
+    {
+     "name": "Tanah Lot Temple",
+     "text": "A stunning sea temple perched on a rock formation, offering breathtaking sunset views.",
+     "photo": "bap1"
+    },
+    {
+     "name": "Tegallalang Rice Terraces",
+     "text": "Marvel at the picturesque Tegallalang Rice Terraces, a symbol of Bali’s agrarian heritage.",
+     "photo": "bap2"
+    },
+    {
+     "name": "Uluwatu Cliff Temple",
+     "text": "Visit Uluwatu Temple, known for its dramatic clifftop views and Kecak dance performances.",
+     "photo": "bap3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Kuta Beach surfing",
+     "text": "Embrace the thrill of surfing at Bali’s iconic Kuta Beach, perfect for beginners and pros alike."
+    },
+    {
+     "name": "Ubud Monkey Forest",
+     "text": "Wander through the mystical Ubud Monkey Forest, home to playful monkeys and ancient temples."
+    },
+    {
+     "name": "Mount Batur trekking",
+     "text": "Hike up Mount Batur and witness a spectacular sunrise over Bali’s volcanic landscape."
+    }
+   ],
+   "eat": "Nasi campur, sate lilit and babi guling, with plenty of vegetarian cafés in Ubud.",
+   "interests": [
+    "Beach",
+    "Couples",
+    "Adventure"
+   ]
+  },
+  {
+   "slug": "royal-malaysia",
+   "kind": "international",
+   "name": "Malaysia",
+   "tagline": "From bustling cities to tranquil beaches, Malaysia has it all.",
+   "about": "Malaysia offers a harmonious blend of modernity and nature. Witness the iconic Petronas Twin Towers and vibrant street markets in Kuala Lumpur. Escape to Langkawi for pristine beaches or the lush tea plantations of Cameron Highlands. A land of diverse cultures, Malaysia promises adventures from cityscapes to rainforests.",
+   "months": [
+    12,
+    1,
+    2,
+    6,
+    7,
+    8
+   ],
+   "daysMin": 5,
+   "daysMax": 7,
+   "gateway": "Kuala Lumpur airport (KUL)",
+   "hero": "ml4",
+   "see": [
+    {
+     "name": "Cameron Highlands",
+     "text": "Known for its lush tea plantations and cool climate, the Cameron Highlands offers a serene escape.",
+     "photo": "mlp1"
+    },
+    {
+     "name": "Malacca's Historic District",
+     "text": "Explore Malaysia’s rich colonial history at Malacca’s heritage sites and vibrant streets.",
+     "photo": null
+    },
+    {
+     "name": "Batu Caves",
+     "text": "Discover spiritual and cultural wonders at the Batu Caves, one of Malaysia's top attractions.",
+     "photo": "mlp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Petronas Twin Towers",
+     "text": "Walk the skybridge high above Kuala Lumpur."
+    },
+    {
+     "name": "Langkawi island hopping",
+     "text": "Beaches and green islands by boat."
+    },
+    {
+     "name": "Jalan Alor",
+     "text": "Kuala Lumpur’s street-food strip, at its best after dark."
+    }
+   ],
+   "eat": "Nasi lemak, char kway teow and satay with peanut sauce.",
+   "interests": [
+    "City",
+    "Family",
+    "Hills"
+   ]
+  },
+  {
+   "slug": "royal-singapore",
+   "kind": "international",
+   "name": "Singapore",
+   "tagline": "Discover the magic of a city where innovation meets tradition.",
+   "about": "Singapore is a futuristic island nation where modernity meets tradition. Explore the iconic Marina Bay Sands, stroll through the surreal Gardens by the Bay, or enjoy a family adventure at Sentosa Island. With its vibrant street food culture and luxury shopping, Singapore offers something for everyone.",
+   "months": [
+    2,
+    3,
+    4,
+    7,
+    8,
+    9
+   ],
+   "daysMin": 4,
+   "daysMax": 6,
+   "gateway": "Changi airport (SIN)",
+   "hero": "sp2",
+   "see": [
+    {
+     "name": "Marina Bay Sands",
+     "text": "Marvel at Singapore’s skyline from this architectural masterpiece, featuring luxury shopping and a stunning infinity pool.",
+     "photo": "spp1"
+    },
+    {
+     "name": "Chinatown Heritage District",
+     "text": "Dive into the vibrant culture of Chinatown with its heritage buildings, temples, and delicious street food.",
+     "photo": null
+    },
+    {
+     "name": "Singapore Flyer",
+     "text": "Take in panoramic views of the city skyline from one of the world’s largest observation wheels.",
+     "photo": "spp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Gardens by the Bay",
+     "text": "Wander between the Supertrees and the cooled glasshouses."
+    },
+    {
+     "name": "Night Safari",
+     "text": "See nocturnal animals after dark in an open-air zoo."
+    },
+    {
+     "name": "Sentosa Island",
+     "text": "Theme-park rides, water slides and beaches in one place."
+    }
+   ],
+   "eat": "Chicken rice, laksa and chilli crab, best at a hawker centre.",
+   "interests": [
+    "City",
+    "Family"
+   ]
+  },
+  {
+   "slug": "royal-maldives",
+   "kind": "international",
+   "name": "Maldives",
+   "tagline": "A haven of tranquility, adventures, and luxury like no other.",
+   "about": "The Maldives is the epitome of paradise, featuring turquoise lagoons, powdery beaches, and luxurious overwater villas. Indulge in world-class diving, snorkeling among vibrant coral reefs, or simply relax under the tropical sun. Perfect for honeymoons and romantic getaways.",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3,
+    4
+   ],
+   "daysMin": 4,
+   "daysMax": 5,
+   "gateway": "Malé airport (MLE), then speedboat or seaplane",
+   "hero": "mdp2",
+   "see": [
+    {
+     "name": "Malé City",
+     "text": "Explore the vibrant capital with colorful markets, Islamic architecture, and local charm.",
+     "photo": "mdp1"
+    },
+    {
+     "name": "Baa Atoll",
+     "text": "Immerse yourself in the UNESCO-protected natural wonder with abundant marine biodiversity.",
+     "photo": "mdp2"
+    },
+    {
+     "name": "Bioluminescent Beach",
+     "text": "Witness the enchanting glow of phytoplankton lighting up the waves at night.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "Scuba diving",
+     "text": "Dive into crystal-clear waters and explore vibrant coral reefs teeming with exotic marine life."
+    },
+    {
+     "name": "Reef snorkelling",
+     "text": "Mesmerizing underwater scenery at world-renowned."
+    },
+    {
+     "name": "Sunset dolphin cruise",
+     "text": "Witness playful dolphins in their natural habitat on a luxurious sunset cruise."
+    }
+   ],
+   "eat": "Mas huni for breakfast, garudhiya fish broth and grilled reef fish.",
+   "interests": [
+    "Beach",
+    "Couples"
+   ]
+  },
+  {
+   "slug": "royal-sri-lanka",
+   "kind": "international",
+   "name": "Sri Lanka",
+   "tagline": "Where golden beaches meet lush highlands and timeless heritage.",
+   "about": "Sri Lanka is a land of stunning diversity, offering golden beaches, ancient ruins, and lush tea plantations. Go on a wildlife safari at Yala National Park, explore the historic city of Galle, or hike through Ella’s rolling hills. A destination that combines adventure, relaxation, and culture.",
+   "months": [
+    12,
+    1,
+    2,
+    3
+   ],
+   "daysMin": 5,
+   "daysMax": 7,
+   "gateway": "Colombo airport (CMB)",
+   "hero": "sl4",
+   "see": [
+    {
+     "name": "Galle Fort",
+     "text": "Walk through this UNESCO World Heritage Site, blending colonial architecture with a tropical setting.",
+     "photo": "slp1"
+    },
+    {
+     "name": "Ella's Nine Arches Bridge",
+     "text": "Admire this stunning railway bridge amidst misty forests and rolling hills.",
+     "photo": "slp2"
+    },
+    {
+     "name": "Yala National Park",
+     "text": "Experience thrilling safaris and spot wildlife, including leopards, elephants, and exotic birds.",
+     "photo": null
+    }
+   ],
+   "do": [
+    {
+     "name": "Whale watching at Mirissa",
+     "text": "Set sail to witness majestic blue whales and dolphins in their natural habitat."
+    },
+    {
+     "name": "Nuwara Eliya tea country",
+     "text": "Explore sprawling tea plantations and experience the art of tea-making in the serene highlands."
+    },
+    {
+     "name": "Climb Sigiriya rock",
+     "text": "Climb the ancient rock fortress and marvel at breathtaking views and historical frescoes."
+    }
+   ],
+   "eat": "Hoppers with sambal, kottu roti and ambul thiyal, the sour fish curry.",
+   "interests": [
+    "Beach",
+    "Hills",
+    "Heritage",
+    "Family"
+   ]
+  },
+  {
+   "slug": "royal-dubai",
+   "kind": "international",
+   "name": "Dubai",
+   "tagline": "Experience a blend of luxury, adventure, and culture like never before.",
+   "about": "Dubai dazzles with its luxury and innovation. Visit the world’s tallest building, the Burj Khalifa, and shop in some of the world’s most extravagant malls. Enjoy desert safaris, water parks, and a vibrant culinary scene in this dynamic city.",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "daysMin": 5,
+   "daysMax": 6,
+   "gateway": "Dubai airport (DXB)",
+   "hero": "dbp1",
+   "see": [
+    {
+     "name": "Burj Al Arab",
+     "text": "An architectural marvel and symbol of Dubai's opulence.",
+     "photo": "dbp1"
+    },
+    {
+     "name": "Dubai Miracle Garden",
+     "text": "Walk through the world’s largest flower garden with breathtaking designs.",
+     "photo": "dbp2"
+    },
+    {
+     "name": "The Dubai Mall & Fountain",
+     "text": "Indulge in luxury shopping and witness the mesmerizing fountain show.",
+     "photo": "dbp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Desert safari",
+     "text": "Experience thrilling dune bashing, camel rides, and a mesmerizing desert sunset."
+    },
+    {
+     "name": "Palm Jumeirah skydiving",
+     "text": "Take the leap and enjoy breathtaking aerial views of Dubai's famous landmarks."
+    },
+    {
+     "name": "Top of the Burj Khalifa",
+     "text": "Ascend the world's tallest building for unmatched views of Dubai's skyline."
+    }
+   ],
+   "eat": "Machboos, shawarma and luqaimat, the date-syrup dumplings.",
+   "interests": [
+    "City",
+    "Family",
+    "Couples"
+   ]
+  },
+  {
+   "slug": "royal-bangkok",
+   "kind": "international",
+   "name": "Bangkok",
+   "tagline": "A city of golden temples, vibrant streets, and endless adventures.",
+   "about": "Bangkok is a bustling city full of contrasts. From ornate temples like Wat Arun to the lively markets and street food of Chatuchak, it’s a city that never sleeps. Whether it’s culture, shopping, or nightlife, Bangkok has it all.",
+   "months": [
+    11,
+    12,
+    1,
+    2
+   ],
+   "daysMin": 4,
+   "daysMax": 5,
+   "gateway": "Bangkok airport (BKK or DMK)",
+   "hero": "bkp1",
+   "see": [
+    {
+     "name": "Wat Arun",
+     "text": "Known for its intricate architecture and serene riverside location.",
+     "photo": "bkp1"
+    },
+    {
+     "name": "Khao San Road",
+     "text": "Bangkok’s hub of nightlife, street food, and backpacker vibes.",
+     "photo": "bkp2"
+    },
+    {
+     "name": "Jim Thompson House",
+     "text": "A cultural museum showcasing Thai silk and art.",
+     "photo": "bkp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Grand Palace",
+     "text": "Discover the grandeur of Thai architecture and history at this iconic landmark."
+    },
+    {
+     "name": "Chatuchak market",
+     "text": "One of the world’s largest markets with everything from souvenirs to local art."
+    },
+    {
+     "name": "Chao Phraya cruise",
+     "text": "Enjoy scenic views of temples and the city skyline during a relaxing cruise."
+    }
+   ],
+   "eat": "Pad thai, tom yum and mango sticky rice.",
+   "interests": [
+    "City",
+    "Family",
+    "Groups"
+   ]
+  },
+  {
+   "slug": "royal-europe",
+   "kind": "international",
+   "name": "Europe",
+   "tagline": "Uncover timeless beauty, iconic landmarks, and unforgettable experiences.",
+   "about": "Europe offers a journey through history and culture. Explore Paris’s Eiffel Tower, Rome’s Colosseum, or Amsterdam’s scenic canals. From romantic getaways to adventurous escapades, Europe’s charm lies in its diversity and timeless appeal.",
+   "months": [
+    4,
+    5,
+    6,
+    9,
+    10
+   ],
+   "daysMin": 8,
+   "daysMax": 12,
+   "gateway": "Chosen with you, by route",
+   "hero": "epp2",
+   "see": [
+    {
+     "name": "Eiffel Tower, Paris",
+     "text": "The symbol of romance and a global cultural icon.",
+     "photo": "epp1"
+    },
+    {
+     "name": "Santorini, Greece",
+     "text": "A picturesque island famous for sunsets and blue-domed churches.",
+     "photo": "epp2"
+    },
+    {
+     "name": "Swiss Alps, Switzerland",
+     "text": "A paradise for nature lovers and adventure seekers.",
+     "photo": "epp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Seine cruise, Paris",
+     "text": "See the riverside landmarks from the water."
+    },
+    {
+     "name": "Colosseum, Rome",
+     "text": "Step into the great Roman amphitheatre."
+    },
+    {
+     "name": "Northern Lights, Norway",
+     "text": "Head into the Arctic Circle for the aurora in the dark months."
+    }
+   ],
+   "eat": "Neapolitan pizza, Paris café breakfasts and Swiss chocolate.",
+   "interests": [
+    "City",
+    "Heritage",
+    "Couples",
+    "Family"
+   ]
+  },
+  {
+   "slug": "royal-thailand",
+   "kind": "international",
+   "name": "Thailand",
+   "tagline": "Discover vibrant cities, serene beaches, and rich traditions.",
+   "about": "Thailand is a treasure trove of exotic beaches, vibrant cities, and spiritual temples. Relax on the sandy shores of Phuket, explore the floating markets of Bangkok, or trek through Chiang Mai’s lush mountains. A land of smiles and unforgettable experiences.",
+   "months": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
+   "daysMin": 5,
+   "daysMax": 7,
+   "gateway": "Bangkok (BKK) or Phuket (HKT) airport",
+   "hero": "tlp3",
+   "see": [
+    {
+     "name": "Phi Phi Islands",
+     "text": "A tropical haven perfect for snorkeling and relaxation.",
+     "photo": null
+    },
+    {
+     "name": "Chiang Mai’s Temples",
+     "text": "A spiritual retreat surrounded by misty mountains.",
+     "photo": "tlp2"
+    },
+    {
+     "name": "Railay Beach, Krabi",
+     "text": "A haven for rock climbers and beach lovers alike.",
+     "photo": "tlp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Phi Phi Islands snorkeling",
+     "text": "Explore the underwater paradise of Thailand’s most stunning islands."
+    },
+    {
+     "name": "Chatuchak market",
+     "text": "Experience one of the world’s largest markets with endless treasures."
+    },
+    {
+     "name": "Grand Palace",
+     "text": "Dive into Thailand’s royal heritage and architectural brilliance."
+    }
+   ],
+   "eat": "Pad thai, green curry and mango sticky rice.",
+   "interests": [
+    "Beach",
+    "City",
+    "Couples",
+    "Groups"
+   ]
+  },
+  {
+   "slug": "royal-vietnam",
+   "kind": "international",
+   "name": "Vietnam",
+   "tagline": "Discover a land of timeless beauty, rich culture, and unforgettable experiences.",
+   "about": "Vietnam is a land of breathtaking landscapes, rich cultural heritage, and warm hospitality. From the emerald rice terraces of Sapa to the mesmerizing limestone karsts of Halong Bay, Vietnam’s natural beauty is unparalleled. Its vibrant cities like Hanoi and Ho Chi Minh City showcase a fascinating blend of modernity and tradition. Explore ancient temples, indulge in flavorful Vietnamese cuisine, and immerse yourself in the history and culture that makes Vietnam a unique and unforgettable destination.",
+   "months": [
+    2,
+    3,
+    4,
+    10,
+    11
+   ],
+   "daysMin": 6,
+   "daysMax": 8,
+   "gateway": "Hanoi (HAN), Da Nang (DAD) or Ho Chi Minh City (SGN) airport",
+   "hero": "vp1",
+   "see": [
+    {
+     "name": "Halong Bay",
+     "text": "A UNESCO World Heritage Site known for its breathtaking limestone formations and tranquil waters.",
+     "photo": "vp1"
+    },
+    {
+     "name": "Hoi An Ancient Town",
+     "text": "Stroll through the lantern-lit streets of this charming historic town.",
+     "photo": "vp2"
+    },
+    {
+     "name": "Hanoi Old Quarter",
+     "text": "Experience the bustling heart of Vietnam with its lively streets, shops, and cafés.",
+     "photo": "vp3"
+    }
+   ],
+   "do": [
+    {
+     "name": "Halong Bay cruise",
+     "text": "Sail between limestone islands, with an overnight cabin if you like."
+    },
+    {
+     "name": "Cycling in Hoi An",
+     "text": "Ride past rice paddies and villages on flat, easy roads."
+    },
+    {
+     "name": "Trekking in Sapa",
+     "text": "Walk terraced rice fields and meet local hill communities."
+    }
+   ],
+   "eat": "Pho, banh mi and fresh rice-paper rolls.",
+   "interests": [
+    "Heritage",
+    "City",
+    "Couples"
+   ]
+  }
+ ],
+ "packages": [
+  {
+   "slug": "coorg-bliss-retreat",
+   "destination": "royal-coorg",
+   "name": "Coorg Bliss Retreat",
+   "price": 9999,
+   "days": 4,
+   "nights": 3,
+   "photo": "coo2",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "coorg-tranquil-escape",
+   "destination": "royal-coorg",
+   "name": "Coorg Tranquil Escape",
+   "price": 9999,
+   "days": 4,
+   "nights": 3,
+   "photo": "coop2",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "goa-adventure-trail",
+   "destination": "royal-goa",
+   "name": "Goa Adventure Trail",
+   "price": 8999,
+   "days": 4,
+   "nights": 3,
+   "photo": "gp3",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "goa-short-trip",
+   "destination": "royal-goa",
+   "name": "Goa Short Trip",
+   "price": 8999,
+   "days": 3,
+   "nights": 2,
+   "photo": "gp1",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "golden-sands-getway",
+   "destination": "royal-goa",
+   "name": "Golden Sands Getaway",
+   "price": 10000,
+   "days": 5,
+   "nights": 4,
+   "photo": "d1",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "enchanting-himachal-getaway",
+   "destination": "royal-himachal-pradesh",
+   "name": "Enchanting Himachal Getaway",
+   "price": 9999,
+   "days": 6,
+   "nights": 5,
+   "photo": "hpp1",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "majestic-himachal-expedition",
+   "destination": "royal-himachal-pradesh",
+   "name": "Majestic Himachal Expedition",
+   "price": 9999,
+   "days": 7,
+   "nights": 6,
+   "photo": "hpp3",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "serene-himachal-retreat",
+   "destination": "royal-himachal-pradesh",
+   "name": "Serene Himachal Retreat",
+   "price": 9999,
+   "days": 6,
+   "nights": 5,
+   "photo": "h2",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "ooty-adventure-expedition",
+   "destination": "royal-ooty",
+   "name": "Ooty Adventure Expedition",
+   "price": 9999,
+   "days": 4,
+   "nights": 3,
+   "photo": "oo3",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "ooty-bliss-escape",
+   "destination": "royal-ooty",
+   "name": "Ooty Bliss Escape",
+   "price": 9999,
+   "days": 4,
+   "nights": 3,
+   "photo": "oo1",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "ooty-dream-getaway",
+   "destination": "royal-ooty",
+   "name": "Ooty Dream Getaway",
+   "price": 9999,
+   "days": 5,
+   "nights": 4,
+   "photo": "oo2",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "ooty-royal-retreat",
+   "destination": "royal-ooty",
+   "name": "Ooty Royal Retreat",
+   "price": 9999,
+   "days": 6,
+   "nights": 5,
+   "photo": "oop3",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "majestic-rajasthan-tour",
+   "destination": "royal-rajasthan",
+   "name": "Majestic Rajasthan Tour",
+   "price": 9999,
+   "days": 8,
+   "nights": 7,
+   "photo": "r2",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "royal-rajasthan-expedition",
+   "destination": "royal-rajasthan",
+   "name": "Royal Rajasthan Expedition",
+   "price": 9999,
+   "days": 6,
+   "nights": 5,
+   "photo": "rp3",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "bali-special-tour",
+   "destination": "royal-bali",
+   "name": "Bali Special Tour",
+   "price": 9999,
+   "days": 5,
+   "nights": 4,
+   "photo": "bap1",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "bangkok-tour-package",
+   "destination": "royal-bangkok",
+   "name": "Bangkok Tour Package",
+   "price": 9999,
+   "days": 5,
+   "nights": 4,
+   "photo": "bk2",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "dubai-5-nights-6-days-tour-package",
+   "destination": "royal-dubai",
+   "name": "Dubai 5 Nights 6 Days",
+   "price": 13999,
+   "days": 6,
+   "nights": 5,
+   "photo": "db4",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "dubai-7-nights-6-days",
+   "destination": "royal-dubai",
+   "name": "Dubai Extended Stay",
+   "price": 13999,
+   "days": null,
+   "nights": null,
+   "photo": "dbp3",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "dubai-special-tour",
+   "destination": "royal-dubai",
+   "name": "Dubai Special Tour",
+   "price": 9999,
+   "days": 5,
+   "nights": 4,
+   "photo": "dbp1",
+   "itinerary": [
+    {
+     "title": "Arrive in Dubai",
+     "text": "Private transfer from the airport to your hotel. Check-in is from 3 pm, and the rest of the day is yours: Kite Beach, Ski Dubai or IMG Worlds of Adventure are all easy options."
+    },
+    {
+     "title": "City tour",
+     "text": "A shared coach tour past Jumeirah Beach, the Atlantis on the Palm, Dubai Museum, the Creek, Jumeirah Mosque and the Mall of the Emirates."
+    },
+    {
+     "title": "Desert safari and BBQ dinner",
+     "text": "A shared 4x4 drive over the dunes, sandboarding and henna painting, then a barbecue dinner in the desert."
+    },
+    {
+     "title": "Marina dhow cruise",
+     "text": "A free morning, then an evening cruise through Dubai Marina with dinner and a Tanoura dance show."
+    },
+    {
+     "title": "Fly home",
+     "text": "Breakfast, check-out by noon and a private transfer to the airport."
+    }
+   ],
+   "inclusions": [
+    "4 nights in a standard hotel with breakfast",
+    "Shared Dubai city tour",
+    "Shared desert safari with BBQ dinner",
+    "Shared Marina dhow cruise with dinner",
+    "Airport transfers both ways"
+   ],
+   "exclusions": [
+    "Personal expenses",
+    "Meals not listed above"
+   ]
+  },
+  {
+   "slug": "royal-dubai-4-night-5-days-tour-package",
+   "destination": "royal-dubai",
+   "name": "Royal Dubai 4 Nights 5 Days",
+   "price": 39999,
+   "days": 5,
+   "nights": 4,
+   "photo": "dubai-wide",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "enchanting-malaysia",
+   "destination": "royal-malaysia",
+   "name": "Enchanting Malaysia",
+   "price": 9999,
+   "days": null,
+   "nights": null,
+   "photo": "ml4",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "malaysia-5-nights-6-days",
+   "destination": "royal-malaysia",
+   "name": "Malaysia 5 Nights 6 Days",
+   "price": 13999,
+   "days": 6,
+   "nights": 5,
+   "photo": "mlp1",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "maldives-special-package",
+   "destination": "royal-maldives",
+   "name": "Maldives Special Package",
+   "price": 9999,
+   "days": 4,
+   "nights": 3,
+   "photo": "ml2",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "singapore-extravaganza",
+   "destination": "royal-singapore",
+   "name": "Singapore Extravaganza",
+   "price": 9999,
+   "days": 6,
+   "nights": 5,
+   "photo": "sp2",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  },
+  {
+   "slug": "srilanka-tour-package",
+   "destination": "royal-sri-lanka",
+   "name": "Sri Lanka Tour Package",
+   "price": 9999,
+   "days": 6,
+   "nights": 5,
+   "photo": "sl4",
+   "itinerary": [],
+   "inclusions": [],
+   "exclusions": []
+  }
+ ],
+ "posts": [
+  {
+   "slug": "luxury-houseboat-honeymoon-romantic-escapes-in-kerala",
+   "title": "A houseboat honeymoon in Kerala: how to plan it",
+   "description": "How a Kerala houseboat honeymoon works: which nights to book, the best months, what to check on the boat, and a simple 6-day route from Hyderabad.",
+   "cover": "kp1",
+   "date": "2025-07-25",
+   "destination": "royal-kerala",
+   "author": "The Royal Tourism team",
+   "body": "A night on the Alleppey backwaters is the part of a Kerala trip most couples remember. You board around midday, drift past villages and paddy fields, and sleep moored beside a quiet canal. Here is how to plan it well.\n\n## One night is usually enough\n\nMost houseboats run on a noon-to-morning pattern: board at lunch, cruise until early evening, moor for the night, and return after breakfast. Two nights can feel slow unless you want to do very little. We suggest one night on the boat and the rest of your stay in Munnar, Thekkady or by the sea.\n\n## When to go\n\nSeptember to March is the comfortable stretch, with December and January the busiest. The monsoon, roughly June to August, is green and quiet, but rain can change the cruising plan.\n\n## What to check before you book\n\n- Is the whole boat private, or only your room?\n- Does the air conditioning run all night or only for set hours?\n- Is the menu vegetarian, seafood or both, and can they handle allergies?\n- Where does the boat moor, and how close are other boats?\n- Are life jackets on board for everyone?\n\n## A simple 6-day route\n\n- Day 1: Fly to Kochi and walk around Fort Kochi in the evening.\n- Days 2 and 3: Drive up to Munnar for tea estates and viewpoints.\n- Day 4: Thekkady, for spice gardens and Periyar.\n- Day 5: Board your houseboat at Alleppey.\n- Day 6: Back to Kochi for the flight home.\n\n## Make it yours\n\nTell us your dates and what you both like. We can plan a candlelit dinner on deck, a cake on board, or a short photo session at sunrise, when the light on the water is at its best."
+  },
+  {
+   "slug": "sailing-with-cordelia-a-luxurious-cruise-experience",
+   "title": "Your first Cordelia cruise: what to expect on board",
+   "description": "Thinking about a Cordelia cruise from India? What a first-timer should know about cabins, food, shore time, packing and when to book.",
+   "cover": "mdp2",
+   "date": "2025-09-03",
+   "destination": "royal-andaman",
+   "author": "The Royal Tourism team",
+   "body": "A cruise suits people who want one holiday with no repacking. You unpack once, and the ship does the travelling. If this is your first time, here is what to know.\n\n## Choosing a cabin\n\nCabins usually come in four types: interior, ocean view, balcony and suite. An interior cabin is the cheapest and perfectly good if you plan to be out on deck all day. If you are celebrating something, spend the difference on a balcony.\n\n## Food on board\n\nMain restaurants are normally part of the fare, while speciality restaurants and alcohol often cost extra. Tell us early about vegetarian, Jain or allergy needs so we can confirm what the ship can do.\n\n## Days at sea and days ashore\n\nA sea day is for the pool, shows and doing nothing. On a port day you can join a shore excursion or explore by yourself. Keep an eye on the all-aboard time, because the ship will not wait.\n\n## What to pack\n\n- A government photo ID, and a passport if your sailing needs one\n- A light jacket for air-conditioned halls\n- One smart outfit for dinner\n- Motion-sickness tablets, if you need them\n- A small day bag, as suitcases can reach the cabin later than you do\n\n## Booking\n\nRoutes, ports and fares change by season, so we confirm the current sailings before you decide anything. Send us your month and the number of travellers, and we will come back with what is open."
+  },
+  {
+   "slug": "post-wedding-shoot-on-holiday",
+   "title": "Why a post-wedding shoot works better on holiday",
+   "description": "Post-wedding shoots without the wedding rush: where to go, what time to shoot, what to wear, and how The Royal Tourism builds one into your trip.",
+   "cover": "h12",
+   "coverDir": "gallery",
+   "date": "2026-12-18",
+   "destination": "royal-maldives",
+   "author": "The Royal Tourism team",
+   "body": "Pre-wedding shoots happen in the middle of planning, shopping and family calls. A post-wedding shoot happens when all of that is over and you are somewhere beautiful, with nowhere to be.\n\n## Pick the light, then the place\n\nThe hour after sunrise and the hour before sunset flatter everyone. Beaches are empty at sunrise. Hills are often clearest in the morning before cloud builds. We plan the shoot first and arrange the day around it.\n\n## Places that photograph well\n\n- Maldives and Andaman, for open water and empty sand\n- Udaipur and Jaipur, for palaces and courtyards\n- Kashmir, for snow in winter and gardens in spring\n- Munnar and Ooty, for tea slopes and mist\n- Santorini, for white walls and blue sea\n\n## What to wear\n\nChoose two outfits, one formal and one easy. Solid colours work better than small patterns. Pack footwear you can walk in, and carry the heels.\n\n## How it fits into your trip\n\nTell us you want a shoot when you enquire. We agree the place, the time and the number of photos with you before you travel, and we check whether the location needs a permit."
+  }
+ ],
+ "gallery": [
+  {
+   "id": "h12",
+   "category": "couples",
+   "w": 589,
+   "h": 760,
+   "alt": "Couple on a boat beside limestone cliffs",
+   "src": "img/gallery/h12.webp"
+  },
+  {
+   "id": "g5",
+   "category": "groups",
+   "w": 703,
+   "h": 760,
+   "alt": "Riders with motorbikes on a tea-estate road",
+   "src": "img/gallery/g5.webp"
+  },
+  {
+   "id": "h3",
+   "category": "couples",
+   "w": 760,
+   "h": 463,
+   "alt": "Couple arriving on a jetty over turquoise water",
+   "src": "img/gallery/h3.webp"
+  },
+  {
+   "id": "g1",
+   "category": "groups",
+   "w": 591,
+   "h": 760,
+   "alt": "A large tour group under a wide sky",
+   "src": "img/gallery/g1.webp"
+  },
+  {
+   "id": "h11",
+   "category": "couples",
+   "w": 760,
+   "h": 583,
+   "alt": "Couple in snow suits with arms spread",
+   "src": "img/gallery/h11.webp"
+  },
+  {
+   "id": "h2",
+   "category": "couples",
+   "w": 760,
+   "h": 463,
+   "alt": "Couple on a ferry deck under a blue sky",
+   "src": "img/gallery/h2.webp"
+  },
+  {
+   "id": "h13",
+   "category": "couples",
+   "w": 589,
+   "h": 760,
+   "alt": "Couple standing on the bow of a yacht",
+   "src": "img/gallery/h13.webp"
+  },
+  {
+   "id": "f7",
+   "category": "families",
+   "w": 760,
+   "h": 735,
+   "alt": "Three travellers on a mountain road",
+   "src": "img/gallery/f7.webp"
+  },
+  {
+   "id": "h1",
+   "category": "couples",
+   "w": 591,
+   "h": 760,
+   "alt": "Couple dressed up for an evening under string lights",
+   "src": "img/gallery/h1.webp"
+  },
+  {
+   "id": "g6",
+   "category": "groups",
+   "w": 760,
+   "h": 584,
+   "alt": "Campfire night",
+   "src": "img/gallery/g6.webp"
+  },
+  {
+   "id": "h8",
+   "category": "couples",
+   "w": 437,
+   "h": 760,
+   "alt": "Couple on a snowy hillside",
+   "src": "img/gallery/h8.webp"
+  },
+  {
+   "id": "h5",
+   "category": "couples",
+   "w": 703,
+   "h": 760,
+   "alt": "Couple in a hill garden",
+   "src": "img/gallery/h5.webp"
+  },
+  {
+   "id": "h14",
+   "category": "couples",
+   "w": 760,
+   "h": 457,
+   "alt": "Couple in their seats on the plane",
+   "src": "img/gallery/h14.webp"
+  },
+  {
+   "id": "h7",
+   "category": "couples",
+   "w": 760,
+   "h": 735,
+   "alt": "Couple in front of the Taj Mahal",
+   "src": "img/gallery/h7.webp"
+  },
+  {
+   "id": "h10",
+   "category": "couples",
+   "w": 760,
+   "h": 342,
+   "alt": "Couple in life jackets on a boat",
+   "src": "img/gallery/h10.webp"
+  },
+  {
+   "id": "h15",
+   "category": "couples",
+   "w": 434,
+   "h": 760,
+   "alt": "Couple outside their hill cottage",
+   "src": "img/gallery/h15.webp"
+  },
+  {
+   "id": "h4",
+   "category": "couples",
+   "w": 760,
+   "h": 325,
+   "alt": "Couple sitting in a green meadow",
+   "src": "img/gallery/h4.webp"
+  },
+  {
+   "id": "h6",
+   "category": "couples",
+   "w": 760,
+   "h": 584,
+   "alt": "Couple setting off with a suitcase",
+   "src": "img/gallery/h6.webp"
+  },
+  {
+   "id": "h9",
+   "category": "couples",
+   "w": 760,
+   "h": 342,
+   "alt": "Couple making a heart by the lake",
+   "src": "img/gallery/h9.webp"
+  },
+  {
+   "id": "f12",
+   "category": "families",
+   "w": 589,
+   "h": 760,
+   "alt": "Two travellers on a rocky riverbank",
+   "src": "img/gallery/f12.webp"
+  },
+  {
+   "id": "f8",
+   "category": "families",
+   "w": 437,
+   "h": 760,
+   "alt": "Group in front of a hill bungalow",
+   "src": "img/gallery/f8.webp"
+  },
+  {
+   "id": "g10",
+   "category": "groups",
+   "w": 760,
+   "h": 342,
+   "alt": "Friends on a boat beside sea cliffs",
+   "src": "img/gallery/g10.webp"
+  },
+  {
+   "id": "g3",
+   "category": "groups",
+   "w": 760,
+   "h": 463,
+   "alt": "Friends at Baga Beach",
+   "src": "img/gallery/g3.webp"
+  },
+  {
+   "id": "g7",
+   "category": "groups",
+   "w": 760,
+   "h": 735,
+   "alt": "Group in a mountain valley",
+   "src": "img/gallery/g7.webp"
+  },
+  {
+   "id": "g9",
+   "category": "groups",
+   "w": 760,
+   "h": 342,
+   "alt": "Tour group gathered at the airport",
+   "src": "img/gallery/g9.webp"
+  },
+  {
+   "id": "g8",
+   "category": "groups",
+   "w": 437,
+   "h": 760,
+   "alt": "Group in warm layers below a snowy ridge",
+   "src": "img/gallery/g8.webp"
+  },
+  {
+   "id": "g4",
+   "category": "groups",
+   "w": 760,
+   "h": 325,
+   "alt": "Group under palm trees",
+   "src": "img/gallery/g4.webp"
+  }
+ ]
+}
