@@ -4,7 +4,7 @@ export const openDb = async file => {
   const url = process.env.DATABASE_URL || process.env.POSTGRES_URL
   if (url) {
     const { default: pg } = await import('pg')
-    const pool = new pg.Pool({ connectionString: url.replace(/[?&]sslmode=[^&]*/, ''), ssl: /localhost|127.0.0.1/.test(url) ? false : { rejectUnauthorized: false }, max: 5, connectionTimeoutMillis: 10000 })
+    const pool = new pg.Pool({ connectionString: url.replace(/([?&])sslmode=[^&]*&?/, '$1').replace(/[?&]$/, ''), ssl: /localhost|127.0.0.1/.test(url) ? false : { rejectUnauthorized: false }, max: 5, connectionTimeoutMillis: 10000 })
     pool.on('error', e => console.error('Database connection dropped:', e.message))
     const via = c => async (sql, ...args) => { let n = 0; const r = await c.query(sql.replace(/\?/g, () => `$${++n}`), args); return { rows: r.rows, changes: r.rowCount } }
     return { kind: 'PostgreSQL', id: 'BIGSERIAL PRIMARY KEY', run: via(pool), tx: async f => { const c = await pool.connect(); try { await c.query('BEGIN'); const x = await f(via(c)); await c.query('COMMIT'); return x } catch (e) { await c.query('ROLLBACK').catch(() => {}); throw e } finally { c.release() } } }
