@@ -5,7 +5,7 @@
   "outputDirectory": "public",
   "functions": {
     "api/index.mjs": {
-      "includeFiles": "{dist/**,content/**}",
+      "includeFiles": "{dist/**,content/**,node_modules/react-router/dist/**}",
       "maxDuration": 30
     }
   },
