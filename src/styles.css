@@ -94,7 +94,7 @@ select { appearance: none; padding-right: 34px; background: #fff url("data:image
 .crest-box { position: relative; width: min(100%, 440px); aspect-ratio: 2.24 / 2.6; }
 .crest-box svg { width: 100%; height: 100%; display: block; overflow: visible; transition: opacity .25s; }
 .crest-box canvas { position: absolute; left: -22%; top: -12%; width: 144%; height: 124%; opacity: 0; pointer-events: none; transition: opacity .25s; }
-.is-live svg { opacity: 0; } .is-live canvas { opacity: 1; pointer-events: auto; }
+.is-live svg { opacity: 0; } .is-live canvas { opacity: 1; pointer-events: auto; touch-action: pan-y pinch-zoom; }
 @keyframes turn { from { opacity: 0; } } .crest-box svg image { animation: turn .45s ease-out; }
 .crest-list a { display: block; color: var(--ink); text-decoration: none; } .crest-list strong { display: block; font: 400 1.375rem/1.15 var(--display); } .crest-list span { color: var(--soft); font-size: .9375rem; }
 .crest-list a:hover strong, .is-hot strong { color: var(--rose); }

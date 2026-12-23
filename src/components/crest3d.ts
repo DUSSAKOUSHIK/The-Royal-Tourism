@@ -99,18 +99,25 @@ export const createCrest = async (canvas: HTMLCanvasElement, box: HTMLElement, u
     return hit ? (hit.object.userData.i as number) : null
   }
   const move = (e: PointerEvent) => {
-    if (e.pointerType === 'touch') return
+    if (e.pointerType === 'touch') {
+      // A sideways drag on the shield tilts it; CSS touch-action leaves up and down swipes to the page.
+      if (e.target !== canvas) return
+      const r = canvas.getBoundingClientRect(), unit = (n: number) => Math.max(-1, Math.min(1, n))
+      aim.set(unit(((e.clientX - r.left) / r.width) * 2 - 1), unit(1 - ((e.clientY - r.top) / r.height) * 2))
+      return
+    }
     aim.set((e.clientX / innerWidth) * 2 - 1, 1 - (e.clientY / innerHeight) * 2)
     const n = e.target === canvas ? pick(e) : null
     if (n !== over) { over = n; canvas.style.cursor = n === null ? '' : 'pointer'; ev.onHover(n) }
   }
+  const release = (e: PointerEvent) => { if (e.pointerType === 'touch') aim.set(0, 0) }
   const click = (e: MouseEvent) => { const n = pick(e as PointerEvent); if (n !== null) ev.onPick(n) }
   const ro = new ResizeObserver(size); ro.observe(box)
   const io = new IntersectionObserver(([x]) => { shown = x.isIntersecting; wake() }); io.observe(box)
-  addEventListener('pointermove', move, { passive: true }); canvas.addEventListener('click', click); document.addEventListener('visibilitychange', wake)
+  addEventListener('pointermove', move, { passive: true }); addEventListener('pointerup', release); addEventListener('pointercancel', release); canvas.addEventListener('click', click); document.addEventListener('visibilitychange', wake)
   const stop = () => {
     cancelAnimationFrame(raf); shown = false; ro.disconnect(); io.disconnect()
-    removeEventListener('pointermove', move); canvas.removeEventListener('click', click); document.removeEventListener('visibilitychange', wake)
+    removeEventListener('pointermove', move); removeEventListener('pointerup', release); removeEventListener('pointercancel', release); canvas.removeEventListener('click', click); document.removeEventListener('visibilitychange', wake)
     crest.traverse(o => { if (o instanceof Mesh) o.geometry.dispose() })
     cache.forEach(p => void p.then(x => x.dispose())); env.dispose(); pm.dispose(); renderer.dispose()
   }
