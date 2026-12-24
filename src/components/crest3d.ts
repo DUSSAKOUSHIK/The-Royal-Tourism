@@ -1,32 +1,54 @@
 import {
-  AmbientLight, Color, DirectionalLight, ExtrudeGeometry, Group, Mesh, MeshBasicMaterial, MeshPhysicalMaterial, PMREMGenerator,
-  PerspectiveCamera, Raycaster, SRGBColorSpace, Scene, Shape, type Texture, TextureLoader, Vector2, WebGLRenderer, type BufferGeometry,
+  AmbientLight, CanvasTexture, Color, DirectionalLight, ExtrudeGeometry, Group, ImageLoader, Mesh, MeshBasicMaterial, MeshPhysicalMaterial, PMREMGenerator,
+  PerspectiveCamera, Raycaster, SRGBColorSpace, Scene, Shape, type Texture, Vector2, WebGLRenderer, type BufferGeometry,
 } from 'three'
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js'
 import { QUARTERS, type Pt, bounds, grow, outline, quarter } from '../lib/crest'
+import { BODY, FADE, FADE_STOPS, HAND, type Panel, lettering, loadFonts } from './Crest'
 
-export type CrestScene = { setPhotos: (u: string[]) => void; setHot: (i: number | null) => void; dispose: () => void }
+export type CrestScene = { setPhotos: (p: Panel[]) => void; setHot: (i: number | null) => void; dispose: () => void }
 type Events = { onHover: (i: number | null) => void; onPick: (i: number) => void; onSlow: () => void }
 
 const shape = (p: Pt[]) => new Shape(p.map(([x, y]) => new Vector2(x, y)))
 
-/** Map a photo over the piece like CSS object-fit: cover (photos are 776 x 576). */
+const GAP = 0.036
+/** Lay the picture over the piece edge to edge. paint() has already cropped it to the same proportions. */
 const coverUv = (g: BufferGeometry, p: Pt[]) => {
-  const b = bounds(p), w = b.x1 - b.x0, h = b.y1 - b.y0, ratio = 776 / 576
-  const sx = w / h > ratio ? 1 : (w / h) / ratio, sy = w / h > ratio ? ratio / (w / h) : 1
+  const b = bounds(p), w = b.x1 - b.x0, h = b.y1 - b.y0
   const pos = g.attributes.position, uv = g.attributes.uv
-  for (let i = 0; i < pos.count; i++) uv.setXY(i, 0.5 + ((pos.getX(i) - b.x0) / w - 0.5) * sx, 0.5 + ((pos.getY(i) - b.y0) / h - 0.5) * sy)
+  for (let i = 0; i < pos.count; i++) uv.setXY(i, (pos.getX(i) - b.x0) / w, (pos.getY(i) - b.y0) / h)
 }
 
-export const createCrest = async (canvas: HTMLCanvasElement, box: HTMLElement, urls: string[], ev: Events): Promise<CrestScene | null> => {
+/** The photo (cropped like CSS object-fit: cover), the fade and the names, as one picture for quarter i. */
+const paint = (img: HTMLImageElement, i: number, p: Panel, boxWidth: number) => {
+  const b = bounds(quarter(QUARTERS[i], GAP)), K = 640, cv = document.createElement('canvas'), g = cv.getContext('2d')!
+  const w = cv.width = Math.round((b.x1 - b.x0) * K), h = cv.height = Math.round((b.y1 - b.y0) * K)
+  const k = Math.max(w / img.naturalWidth, h / img.naturalHeight), iw = img.naturalWidth * k, ih = img.naturalHeight * k
+  g.drawImage(img, (w - iw) / 2, (h - ih) / 2, iw, ih)
+  const t = lettering(i, p, boxWidth, true), Y = (y: number) => (b.y1 - y) * K, [from, mid, full] = t.fade
+  const fade = g.createLinearGradient(0, Y(from), 0, Y(full)), rgb = new Color(FADE).getHexString()
+  ;[0, (from - mid) / (from - full), 1].forEach((o, n) => fade.addColorStop(o, `#${rgb}${Math.round(FADE_STOPS[n] * 255).toString(16).padStart(2, '0')}`))
+  g.fillStyle = fade; g.fillRect(0, 0, w, h)
+  g.fillStyle = '#fff'; g.textAlign = t.right ? 'left' : 'right'
+  const write = (l: { text: string; y: number; size: number }, font: string) => { g.font = font.replace('$', `${l.size * K}px`); g.fillText(l.text, (t.x - b.x0) * K, Y(l.y)) }
+  write(t.place, `400 $ ${HAND}`); if (t.spot) write(t.spot, `600 $ ${BODY}`)
+  const tx = new CanvasTexture(cv); tx.colorSpace = SRGBColorSpace; tx.anisotropy = 4
+  return tx
+}
+
+export const createCrest = async (canvas: HTMLCanvasElement, box: HTMLElement, panels: Panel[], ev: Events): Promise<CrestScene | null> => {
   let renderer: WebGLRenderer
   try { renderer = new WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'low-power' }) } catch { return null }
-  const loader = new TextureLoader(), cache = new Map<string, Promise<Texture>>()
-  const load = (u: string) => {
-    if (!cache.has(u)) cache.set(u, loader.loadAsync(u).then(t => { t.colorSpace = SRGBColorSpace; t.anisotropy = 4; return t }))
-    return cache.get(u)!
+  const loader = new ImageLoader(), cache = new Map<string, Promise<Texture>>()
+  // The small line has a minimum size on screen, so the names are drawn for the width of the box, in steps.
+  const step = () => Math.max(200, Math.floor(box.clientWidth / 20) * 20)
+  let drawn = step()
+  const load = (p: Panel, i: number) => {
+    const w = drawn, id = JSON.stringify([i, w, p])
+    if (!cache.has(id)) cache.set(id, Promise.all([loader.loadAsync(p.url), loadFonts(p.place + p.spot)]).then(([img]) => paint(img, i, p, w)))
+    return cache.get(id)!
   }
-  const first = await Promise.all(urls.map(load))
+  const first = await Promise.all(panels.map(load))
 
   const scene = new Scene(), camera = new PerspectiveCamera(26, 1, 0.1, 30)
   const pm = new PMREMGenerator(renderer); const env = pm.fromScene(new RoomEnvironment(), 0.04).texture
@@ -45,7 +67,7 @@ export const createCrest = async (canvas: HTMLCanvasElement, box: HTMLElement, u
   plate(1.085, 0.07, -0.16, enamel); plate(1.045, 0.03, -0.08, porcelain)
 
   const pieces = QUARTERS.map((q, i) => {
-    const pts = quarter(q, 0.036), b = bounds(pts), cx = (b.x0 + b.x1) / 2, cy = (b.y0 + b.y1) / 2
+    const pts = quarter(q, GAP), b = bounds(pts), cx = (b.x0 + b.x1) / 2, cy = (b.y0 + b.y1) / 2
     const geo = new ExtrudeGeometry(shape(pts), { depth: 0.07, bevelEnabled: true, bevelSize: 0.01, bevelThickness: 0.012, bevelSegments: 4 })
     coverUv(geo, pts); geo.translate(-cx, -cy, 0)
     const face = new MeshBasicMaterial({ map: first[i], toneMapped: false })
@@ -54,7 +76,7 @@ export const createCrest = async (canvas: HTMLCanvasElement, box: HTMLElement, u
   })
 
   const aim = new Vector2(0, 0), pointer = new Vector2(9, 9), ray = new Raycaster()
-  let hot: number | null = null, over: number | null = null, shown = true, raf = 0, last = 0, t = 0, seen = 0, slow = 0, current = urls.join()
+  let hot: number | null = null, over: number | null = null, shown = true, raf = 0, last = 0, t = 0, seen = 0, slow = 0, faces = panels, current = JSON.stringify(panels), redraw = 0
 
   const size = () => {
     const w = canvas.clientWidth, h = canvas.clientHeight
@@ -63,6 +85,11 @@ export const createCrest = async (canvas: HTMLCanvasElement, box: HTMLElement, u
     camera.aspect = w / h
     // The canvas is 1.24x the SVG box, so fit 2.6 * 1.24 world units vertically.
     camera.position.set(0, -0.08, (2.6 * 1.24) / 2 / Math.tan((camera.fov * Math.PI) / 360)); camera.updateProjectionMatrix()
+    clearTimeout(redraw)
+    if (step() !== drawn) redraw = window.setTimeout(() => {
+      drawn = step(); const w = drawn, was = current
+      faces.forEach((x, i) => void load(x, i).then(tx => { const p = pieces[i]; if (w !== drawn || was !== current || !p) return; if (p.next) p.next = tx; else { p.face.map = tx; p.face.needsUpdate = true } }))
+    }, 200)
   }
   const frame = (now: number) => {
     raf = 0
@@ -111,7 +138,7 @@ export const createCrest = async (canvas: HTMLCanvasElement, box: HTMLElement, u
   const io = new IntersectionObserver(([x]) => { shown = x.isIntersecting; wake() }); io.observe(box)
   addEventListener('pointermove', move, { passive: true }); canvas.addEventListener('click', click); document.addEventListener('visibilitychange', wake)
   const stop = () => {
-    cancelAnimationFrame(raf); shown = false; ro.disconnect(); io.disconnect()
+    cancelAnimationFrame(raf); clearTimeout(redraw); shown = false; ro.disconnect(); io.disconnect()
     removeEventListener('pointermove', move); canvas.removeEventListener('click', click); document.removeEventListener('visibilitychange', wake)
     crest.traverse(o => { if (o instanceof Mesh) o.geometry.dispose() })
     cache.forEach(p => void p.then(x => x.dispose())); env.dispose(); pm.dispose(); renderer.dispose()
@@ -121,9 +148,10 @@ export const createCrest = async (canvas: HTMLCanvasElement, box: HTMLElement, u
   return {
     setHot: i => { hot = i },
     setPhotos: next => {
-      if (next.join() === current) return
-      current = next.join()
-      next.forEach((u, i) => void load(u).then(tx => { if (current === next.join() && pieces[i]) { const p = pieces[i]; p.next = tx; p.wait = i * 0.09; if (p.flip >= 0.5) p.flip = 1 - p.flip } }))
+      const id = JSON.stringify(next)
+      if (id === current) return
+      current = id; faces = next
+      next.forEach((x, i) => void load(x, i).then(tx => { if (current === id && pieces[i]) { const p = pieces[i]; p.next = tx; p.wait = i * 0.09; if (p.flip >= 0.5) p.flip = 1 - p.flip } }))
     },
     dispose: stop,
   }

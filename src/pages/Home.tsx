@@ -42,7 +42,7 @@ const Hero = ({ season, setSeason }: { season: Season; setSeason: (s: Season) =>
       </div>
       <div className="wrap hero-in">
         <div className="hero-text">
-          <h1><Rich t={h.title} /><small>{h.titleLine}</small></h1>
+          <h1><Rich t={h.title} /><small className="sr">{h.titleLine}</small></h1>
           <p>{h.intro}</p>
           <Go href="#enquire">Plan my trip</Go>
         </div>
@@ -99,17 +99,6 @@ const India = () => {
   )
 }
 
-const Reviews = () => {
-  const { home: h, reviews } = useContent().site
-  return (
-    <section className="praise">
-      <div className="wrap"><Head left title={h.reviewsTitle} text={h.reviewsText} />
-        <Rail label="Reviews">{reviews.reviews.map(r => <li key={r.name}><figure><blockquote>{r.text}</blockquote><figcaption><i aria-hidden="true">{r.name.split(' ').map(x => x[0]).slice(0, 2).join('')}</i>{r.name}</figcaption></figure></li>)}</Rail>
-      </div>
-    </section>
-  )
-}
-
 const packsOf = (c: Content) => c.site.home.featured.flatMap(f => { const p = c.packages.find(x => x.slug === f.package), d = p && c.destinations.find(x => x.slug === p.destination); return p && d ? [{ p, d }] : [] })
 
 export const Home = () => {
@@ -129,7 +118,7 @@ export const Home = () => {
         <div><Head left title={h.whyTitle} />
           <ul data-show="stagger">{h.why.map(w => <li key={w.title}><h3>{w.title}</h3><p>{w.text}</p></li>)}</ul></div>
         <div className="why-crest"><Crest season={season} />
-          <a className="chip k1" href={biz.mapLink} target="_blank" rel="noopener"><b>4.9</b> on Google</a><Link className="chip k2" to="/when-to-go">Best for {c.site.seasons[season].label.toLowerCase()}</Link></div>
+          <p><a className="chip" href={biz.mapLink} target="_blank" rel="noopener"><b>4.9</b> on Google</a><Link className="chip" to="/when-to-go">Best for {c.site.seasons[season].label.toLowerCase()}</Link></p></div>
       </div></section>
 
       <section className="wrap block">
@@ -142,8 +131,6 @@ export const Home = () => {
         <div className="wrap"><div data-show="rise"><h2><Rich t={h.shootTitle} /></h2><Paras text={h.shootText} />
           <div className="film-foot"><Go to="/post-wedding-shoot">See how the shoot works</Go><span className="snaps" aria-hidden="true"><img src={asset(shoot.photoLeft)} width="589" height="760" loading="lazy" alt="" /><img src={asset(shoot.homePhotoRight)} width="591" height="760" loading="lazy" alt="" /></span></div></div></div>
       </section>
-
-      <Reviews />
 
       <section className="corp"><div className="wrap">
         <div data-show="rise"><h2><Rich t={h.corporateTitle} /></h2><p>{h.corporateText}</p><p className="pair"><Link className="btn" to="/corporate-tour">Plan a team trip</Link><Link className="btn is-line" to="/corporate-tour">How it works</Link></p></div>
@@ -163,17 +150,10 @@ export const Home = () => {
         <div data-show="rise"><h2><Rich t={h.storyTitle} /></h2><Paras text={h.storyText} /><p><Go quiet to="/about-us">Meet the team and see their work</Go></p></div>
       </section>
 
-      <section className="cruise">
-        <Img id={h.cruisePhoto} alt="" sizes="100vw" />
-        <svg className="wave" viewBox="0 0 2400 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30q150-30 300 0t300 0 300 0 300 0 300 0 300 0 300 0 300 0V0H0Z" /></svg>
-        <div className="wrap"><div data-show="rise"><h2><Rich t={h.cruiseTitle} /></h2><p>{h.cruiseText}</p><p className="pair"><Go href="#enquire">Ask about a cruise</Go>{h.cruiseLink && <Link to={h.cruiseLink}>Read: your first cruise</Link>}</p></div>
-          <ul>{h.cruises.map(x => <li key={x.name}>{x.logoPhoto ? <img src={asset(x.logoPhoto)} loading="lazy" alt={x.name} /> : x.name}</li>)}</ul></div>
-      </section>
-
-      <section className="wrap block">
+      <section className="stories"><div className="wrap">
         <Head title={h.blogTitle}><p><Link to="/blogs">Read all</Link></p></Head>
         <ul className="posts" data-show="stagger">{c.posts.slice(0, 3).map(p => <li key={p.slug}><Link to={`/blogs/${p.slug}`}><span className="ph">{p.coverDir ? <img src={asset(`img/${p.coverDir}/${p.cover}.webp`)} width="776" height="576" loading="lazy" alt="" /> : <Img id={p.cover} alt="" sizes="(min-width: 900px) 400px, 92vw" />}</span><h3>{p.title}</h3><p>{p.description}</p></Link></li>)}</ul>
-      </section>
+      </div></section>
 
       {h.partners.length > 0 && <section className="wrap with"><h2><Rich t={h.partnersTitle} /></h2><ul>{h.partners.map(x => <li key={x.name}>{x.logoPhoto ? <img src={asset(x.logoPhoto)} loading="lazy" alt={x.name} /> : x.name}</li>)}</ul></section>}
       <Faq items={h.questions} />

@@ -4,13 +4,12 @@ import { asset, useContent } from '../lib/content'
 
 const CATS = [['all', 'All'], ['couples', 'Couples'], ['families', 'Families'], ['groups', 'Groups']] as const
 
-/** Two rows of real photos drifting in opposite directions. They stop under the pointer or a tap on Pause. */
+/** Two rows of real photos drifting in opposite directions. They stop under the pointer. */
 export const GalleryRows = () => {
-  const c = useContent(), [still, setStill] = useState(false), n = Math.min(c.gallery.length, 18), rows = [c.gallery.slice(0, Math.ceil(n / 2)), c.gallery.slice(Math.ceil(n / 2), n)]
+  const c = useContent(), n = Math.min(c.gallery.length, 18), rows = [c.gallery.slice(0, Math.ceil(n / 2)), c.gallery.slice(Math.ceil(n / 2), n)]
   return (
-    <div className={still ? 'rows-2 is-still' : 'rows-2'}>
+    <div className="rows-2">
       {rows.map((r, i) => <div key={i} className="drift">{[0, 1].map(k => <ul key={k} aria-hidden={k ? true : undefined}>{r.map(g => <li key={g.id}><Link to="/gallery" tabIndex={k ? -1 : undefined}><img src={asset(g.src)} width={g.w} height={g.h} alt={k ? '' : g.alt} loading="lazy" /></Link></li>)}</ul>)}</div>)}
-      <button type="button" className="hold" onClick={() => setStill(!still)} aria-label={still ? 'Move the photos' : 'Pause the photos'}><svg viewBox="0 0 12 12" aria-hidden="true"><path d={still ? 'M2 1l9 5-9 5Z' : 'M2 1h3v10H2ZM7 1h3v10H7Z'} /></svg></button>
     </div>
   )
 }
