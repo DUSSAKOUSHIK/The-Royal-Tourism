@@ -1,5 +1,6 @@
 import { type ReactNode, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
+import { siWhatsapp } from 'simple-icons'
 import { PREVIEW, asset, url, useBiz, useContent } from '../lib/content'
 import { seoFor } from '../lib/seo'
 import { api } from '../lib/api'
@@ -127,7 +128,7 @@ export const Layout = ({ children }: { children: ReactNode }) => {
       {moved && <div className="flyby" key={`f${pathname}`} aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M2 14 30 2 20 30l-5-11L2 14Z" /></svg></div>}
       {!staff && <nav className="dockbar" aria-label="Quick links"><NavLink to="/" end><Icon n="home" />Home</NavLink><NavLink to="/holidays/domestic"><Icon n="holidays" />India</NavLink><NavLink to="/holidays/international"><Icon n="flights" />World</NavLink><a href={biz.tel}><Icon n="phone" />Call</a><a href={biz.wa('Hi Royal Tourism, I would like help planning a trip.')} target="_blank" rel="noopener"><Icon n="chat" />WhatsApp</a></nav>}
       {!staff && <a className="wa" href={biz.wa('Hi Royal Tourism, I would like help planning a trip.')} target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Zm0 2a7 7 0 1 1-3.6 13l-.4-.2-2.2.6.6-2.1-.3-.4A7 7 0 0 1 12 5Zm-2.6 3.4c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2s.9 2.300 1 2.500c.2.2 1.800 2.800 4.400 3.800 2.100.8 2.600.600 3 .600.500 0 1.500-.600 1.700-1.200.2-.6.2-1.100.1-1.200l-.5-.3-1.700-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-3-2.700c-.200-.300 0-.400.100-.600l.500-.600c.100-.200.1-.300 0-.500l-.8-1.900c-.2-.5-.400-.5-.6-.5h-.7Z" /></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d={siWhatsapp.path} /></svg>
         <span>WhatsApp</span>
       </a>}
     </>
