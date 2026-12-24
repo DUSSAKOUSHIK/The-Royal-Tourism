@@ -53,7 +53,7 @@ Admin, then Bulk upload. Export packages, destinations or blogs from the old MyS
 |---|---|
 | `content/seed.json` | Starting content. Read once, when the database is first created. |
 | `src/lib/site.ts` | Starting text for every fixed page, and the shape the admin editor follows |
-| `src/components/crest3d.ts` | The 3D shield. Phones and slow computers get the light SVG version instead. |
+| `src/components/crest3d.ts` | The 3D shield. Slow or low-memory devices, data saver and reduced motion get the light SVG version instead. |
 | `src/lib/seo.ts` | Titles, descriptions and structured data for every page |
 | `src/lib/bulk.ts` | CSV reading, column matching and checks |
 | `server/` | Pages, API, admin sign-in, sitemap, redirects |

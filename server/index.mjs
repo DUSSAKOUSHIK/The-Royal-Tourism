@@ -9,7 +9,8 @@ import { openStore } from './store.mjs'
 import { DEST_SHAPE, PACK_SHAPE, SITE as DEFAULTS, complete, conform, okPhoto, paths, render, seoFor } from '../dist/server/entry-server.js'
 
 const ROOT = resolve(import.meta.dirname, '..')
-const DATA = resolve(process.env.DATA_DIR ?? join(ROOT, 'data'))
+// Vercel's code folder is read-only, so fall back to its temporary folder there.
+const DATA = resolve(process.env.DATA_DIR ?? (process.env.VERCEL ? '/tmp/data' : join(ROOT, 'data')))
 const SITE = (process.env.SITE_URL ?? 'https://theroyaltourism.in').replace(/\/$/, '')
 const PORT = Number(process.env.PORT ?? 3000)
 const HASH = process.env.ADMIN_PASSWORD_HASH ?? ''
@@ -246,4 +247,6 @@ app.use((e, req, res, _next) => {
   res.status(code).type('html').send('<!doctype html><meta name="viewport" content="width=device-width"><title>Something went wrong</title><body style="font:18px/1.5 sans-serif;padding:15vh 8vw;color:#2e1029"><h1>Something went wrong on our side</h1><p>Please try again, or call <a href="tel:+918977008007">+91 89770 08007</a>.</p>')
 })
 if (!existsSync(join(ROOT, 'dist/client/index.html'))) throw Error('Run "npm run build" first')
-app.listen(PORT, () => console.log(`The Royal Tourism is running on port ${PORT}, data in ${store.kind}, photos in ${media.kind}${INDEX ? '' : ' (hidden from search engines until ALLOW_INDEXING=1)'}`))
+if (!process.env.VERCEL) app.listen(PORT, () => console.log(`The Royal Tourism is running on port ${PORT}, data in ${store.kind}, photos in ${media.kind}${INDEX ? '' : ' (hidden from search engines until ALLOW_INDEXING=1)'}`))
+
+export default app
