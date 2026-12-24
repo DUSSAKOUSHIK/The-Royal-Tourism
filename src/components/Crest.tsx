@@ -52,8 +52,8 @@ export const Crest = ({ season }: { season: Season }) => {
     const el = box.current, cv = canvas.current
     const conn = (navigator as { connection?: { saveData?: boolean } }).connection
     const mem = (navigator as { deviceMemory?: number }).deviceMemory ?? 8
-    // Phones keep the SVG crest: same look, no 3D download and no work for the processor.
-    if (!el || !cv || conn?.saveData || mem < 4 || !matchMedia('(min-width: 700px) and (hover: hover) and (prefers-reduced-motion: no-preference)').matches) return
+    // Phones get the 3D crest too. Data saver, low memory and reduced motion keep the SVG; onSlow falls back to it.
+    if (!el || !cv || conn?.saveData || mem < 4 || !matchMedia('(prefers-reduced-motion: no-preference)').matches) return
     let dead = false
     const start = () => import('./crest3d').then(m => m.createCrest(cv, el, panels, { onHover: setHot, onPick: i => go.current(i), onSlow: () => { scene.current = null; setLive(false) } })).then(s => {
       if (dead) return s?.dispose()
