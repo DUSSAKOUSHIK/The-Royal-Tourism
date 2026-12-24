@@ -1,17 +1,30 @@
 /** Every word and photo on the fixed pages. These are the starting values; Admin > Pages edits a saved copy. */
 export const SITE = {
   home: {
-    title: 'Holidays from Hyderabad, planned by people who pick up the phone',
-    intro: 'Tour packages across India and abroad for couples, families, friends and teams. You get one person who plans your trip and stays reachable until you are home.',
-    packagesTitle: 'Packages to start from', packagesText: 'Every price is per person. Change the hotels, the days or the route and we will reprice it.',
-    featured: [{ package: 'golden-sands-getway' }, { package: 'dubai-special-tour' }, { package: 'enchanting-himachal-getaway' }, { package: 'maldives-special-package' }, { package: 'ooty-dream-getaway' }, { package: 'singapore-extravaganza' }],
-    shootTitle: 'The post-wedding shoot', shootText: 'The wedding is over, the family has gone home, and you are somewhere beautiful. That is the time for photographs.\n\nWe build a couple shoot into your holiday: the place, the light and the hour, planned around your trip.',
-    galleryTitle: 'Our travellers, their photos', galleryText: 'No stock models. These are people who travelled with us.',
-    storyTitle: 'Planned by Mouli and his team in Begumpet', storyText: 'Sudha Chandra Mouli has spent more than 15 years in travel and has served over 10,000 families. Read our reviews and his name keeps coming up, usually because he answered the phone.',
-    reviewsTitle: 'What travellers say', reviewsText: 'Rated 4.9 from more than 340 reviews on Google.',
-    blogTitle: 'Before you book',
-    partnersTitle: 'We book with', partnersText: 'IndiGo, Emirates, Taj Hotels, Sterling, Club Mahindra, Cordelia Cruises, MakeMyTrip, Cleartrip and Alhind.',
-    enquiryTitle: 'Tell us where you want to go', enquiryText: 'We read every enquiry ourselves and call you back with a plan and a written price. No payment until you are happy with both.',
+    title: 'See the world, travel *royally*', titleLine: 'Holiday packages from Hyderabad',
+    intro: 'Twenty-nine destinations across India and abroad. One person plans your trip and stays on the phone until you are home.',
+    heroVideoLink: '/video/sky.mp4', heroPosterPhoto: 'img/video/sky.webp',
+    trust: [{ title: 'Rated 4.9 on Google', text: 'More than 340 reviews' }, { title: 'Visa help', text: 'We check your papers' }, { title: 'EMI available', text: 'Pay in instalments' }],
+    worldTitle: 'Explore the *world*', worldText: 'Beaches, skylines and old cities, with the visa papers checked before you fly.',
+    indiaTitle: 'Discover *India*', indiaText: 'Hills, temples, backwaters and beaches, all planned from Hyderabad.',
+    whyTitle: 'Why travel with *us*',
+    why: [{ title: 'A trip made for you', text: 'We start from your dates, your pace and your budget, then write the plan.' }, { title: 'Guides who know the place', text: 'Local guides who can tell you what the signboard does not.' }, { title: 'Comfortable stays', text: 'Homely, well-kept hotels in the right part of town.' }, { title: 'One person to call', text: 'The person who planned your trip answers while you are on it.' }],
+    packagesTitle: 'Royal *bestsellers*', packagesText: 'Every price is per person. Change the hotels, the days or the route and we will reprice it.',
+    featured: [{ package: 'dubai-special-tour' }, { package: 'enchanting-himachal-getaway' }, { package: 'maldives-special-package' }, { package: 'golden-sands-getway' }, { package: 'ooty-dream-getaway' }, { package: 'singapore-extravaganza' }],
+    shootTitle: 'Post-wedding *shoot*', shootText: 'The wedding is over, the family has gone home, and you are somewhere beautiful. That is the time for photographs.\n\nWe build a couple shoot into your holiday: the place, the light and the hour, planned around your trip.',
+    shootVideoLink: '/video/couple.mp4', shootPosterPhoto: 'img/video/couple.webp',
+    galleryTitle: 'Our travellers, their *photos*', galleryText: 'No stock models. These are people who travelled with us.',
+    storyTitle: 'Planned by *Mouli* and his team', storyText: 'Sudha Chandra Mouli has spent more than 15 years in travel and has served over 10,000 families. Read our reviews and his name keeps coming up, usually because he answered the phone.',
+    stats: [{ value: '15+', label: 'years in travel' }, { value: '10,000+', label: 'families served' }, { value: '4.9', label: 'on Google, from 340+ reviews' }],
+    reviewsTitle: 'What travellers *say*', reviewsText: 'Rated 4.9 from more than 340 reviews on Google.',
+    blogTitle: 'Travel *stories*',
+    corporateTitle: 'Corporate *tours*', corporateText: 'Team offsites, reward trips and conferences. One contact handles the travel, the stay and the schedule.', corporatePhotos: [{ photo: 'img/gallery/g9.webp' }, { photo: 'dubai-wide' }, { photo: 'img/gallery/g1.webp' }, { photo: 'spp3' }, { photo: 'img/gallery/g5.webp' }],
+    numbersTitle: 'This is *Royal Tourism*',
+    cruiseTitle: 'Set sail on a *cruise*', cruiseText: 'From a weekend on the Arabian Sea to a week in the Mediterranean. Tell us your dates and we will look for the cabin.', cruisePhoto: 'w-maldives', cruiseLink: '/blogs/sailing-with-cordelia-a-luxurious-cruise-experience',
+    cruises: [{ name: 'Cordelia Cruises', logoPhoto: 'img/partners/cordelia.webp' }, { name: 'Royal Caribbean', logoPhoto: 'img/partners/royal-caribbean.webp' }, { name: 'MSC Cruises', logoPhoto: 'img/partners/msc.webp' }, { name: 'Costa', logoPhoto: 'img/partners/costa.webp' }, { name: 'Celebrity Cruises', logoPhoto: 'img/partners/celebrity.webp' }, { name: 'Norwegian Cruise Line', logoPhoto: 'img/partners/norwegian.webp' }, { name: 'Carnival', logoPhoto: 'img/partners/carnival.webp' }, { name: 'Resorts World Cruises', logoPhoto: 'img/partners/resorts-world.webp' }, { name: 'Holland America Line', logoPhoto: 'img/partners/holland-america.webp' }, { name: 'Avalon Waterways', logoPhoto: 'img/partners/avalon.webp' }],
+    partnersTitle: 'We are *associated* with', partners: [{ name: 'IndiGo', logoPhoto: 'img/partners/indigo.webp' }, { name: 'Emirates', logoPhoto: 'img/partners/emirates.webp' }, { name: 'Taj Hotels', logoPhoto: 'img/partners/taj.webp' }, { name: 'Sterling', logoPhoto: 'img/partners/sterling.webp' }, { name: 'Club Mahindra', logoPhoto: 'img/partners/club-mahindra.webp' }, { name: 'Cordelia Cruises', logoPhoto: 'img/partners/cordelia.webp' }, { name: 'MakeMyTrip', logoPhoto: 'img/partners/makemytrip.webp' }, { name: 'Cleartrip', logoPhoto: 'img/partners/cleartrip.webp' }, { name: 'Alhind', logoPhoto: 'img/partners/alhind.webp' }],
+    askVideoLink: '/video/sky.mp4', askPosterPhoto: 'img/video/sky.webp',
+    enquiryTitle: 'Tell us where you want to *go*', enquiryText: 'We read every enquiry ourselves and call you back with a plan and a written price. No payment until you are happy with both.',
     questions: [
       { q: 'Can you plan a trip that is not on the website?', a: 'Yes. The packages here are starting points. Tell us where, when and with whom, and we will build the rest.' },
       { q: 'Do you only take bookings from Hyderabad?', a: 'No. Our main office is in Begumpet, Hyderabad, and we have teams in Goa and Kolhapur. We can plan your trip from any city in India.' },
@@ -21,10 +34,10 @@ export const SITE = {
     ],
   },
   seasons: {
-    winter: { label: 'Winter', line: 'Snow in Kashmir, sun everywhere else.', months: [11, 12, 1, 2], picks: [{ destination: 'royal-jammu-kashmir', photo: 'jkp2' }, { destination: 'royal-dubai', photo: 'dbp1' }, { destination: 'royal-kerala', photo: 'kp1' }, { destination: 'royal-rajasthan', photo: 'rp2' }] },
-    summer: { label: 'Summer', line: 'Cool hills while the plains heat up.', months: [3, 4, 5, 6], picks: [{ destination: 'royal-himachal-pradesh', photo: 'hpp2' }, { destination: 'royal-europe', photo: 'epp2' }, { destination: 'royal-ooty', photo: 'oop3' }, { destination: 'royal-darjeeling-gangtok', photo: 'dgp2' }] },
-    monsoon: { label: 'Monsoon', line: 'Dry skies, if you know where to look.', months: [7, 8, 9], picks: [{ destination: 'royal-ladakh', photo: 'lp1' }, { destination: 'royal-bali', photo: 'bap1' }, { destination: 'royal-malaysia', photo: 'mlp1' }, { destination: 'royal-singapore', photo: 'spp3' }] },
-    festive: { label: 'Festive', line: 'Dasara lights and clear October days.', months: [10], picks: [{ destination: 'royal-mysore', photo: 'msp1' }, { destination: 'royal-delhi-agra-jaipur', photo: 'dajp2' }, { destination: 'royal-amritsar', photo: 'amp1' }, { destination: 'royal-vietnam', photo: 'vp1' }] },
+    winter: { label: 'Winter', line: 'Snow in Kashmir, sun everywhere else.', videoLink: '/video/winter.mp4', posterPhoto: 'img/video/winter.webp', months: [11, 12, 1, 2], picks: [{ destination: 'royal-jammu-kashmir', photo: 'jkp2' }, { destination: 'royal-dubai', photo: 'dbp1' }, { destination: 'royal-kerala', photo: 'kp1' }, { destination: 'royal-rajasthan', photo: 'rp2' }] },
+    summer: { label: 'Summer', line: 'Cool hills, or a warm lagoon before the rains.', videoLink: '/video/summer.mp4', posterPhoto: 'img/video/summer.webp', months: [3, 4, 5, 6], picks: [{ destination: 'royal-himachal-pradesh', photo: 'hpp2' }, { destination: 'royal-europe', photo: 'epp2' }, { destination: 'royal-maldives', photo: 'w-maldives' }, { destination: 'royal-darjeeling-gangtok', photo: 'dgp2' }] },
+    monsoon: { label: 'Monsoon', line: 'Dry skies, if you know where to look.', videoLink: '/video/monsoon.mp4', posterPhoto: 'img/video/monsoon.webp', months: [7, 8, 9], picks: [{ destination: 'royal-ladakh', photo: 'lp1' }, { destination: 'royal-bali', photo: 'bap1' }, { destination: 'royal-malaysia', photo: 'mlp1' }, { destination: 'royal-singapore', photo: 'spp3' }] },
+    festive: { label: 'Festive', line: 'Dasara lights first, then New Year in Dubai.', videoLink: '/video/festive.mp4', posterPhoto: 'img/video/festive.webp', months: [10], picks: [{ destination: 'royal-mysore', photo: 'msp1' }, { destination: 'royal-delhi-agra-jaipur', photo: 'dajp2' }, { destination: 'royal-amritsar', photo: 'amp1' }, { destination: 'royal-dubai', photo: 'dbp1' }] },
   },
   menu: {
     top: [{ label: 'Corporate', link: '/corporate-tour' }, { label: 'Visa', link: '/visa' }],
@@ -37,7 +50,7 @@ export const SITE = {
     ],
   },
   about: {
-    title: 'The people behind The Royal Tourism', founderName: 'Sudha Chandra Mouli', founderRole: 'Founder and CMD', founderPhoto: 'img/team/founder.webp',
+    title: 'The people behind *Royal Tourism*', founderName: 'Sudha Chandra Mouli', founderRole: 'Founder and CMD', founderPhoto: 'img/team/founder.webp',
     text: 'Sudha Chandra Mouli founded The Royal Tourism and runs its operations. He has more than 15 years in travel, and the company has served over 10,000 families.\n\nHe believes an itinerary should fit the people taking it. So we start with a conversation, not a brochure.',
     teamTitle: 'The team',
     team: [{ name: 'Sneha Amand', role: 'Manager, Sales and Operations', text: '', photo: 'img/team/sneha.webp' }, { name: 'Neha Sadalage', role: 'Manager, Operations, Maharashtra', text: '', photo: 'img/team/neha.webp' }, { name: 'Sreenu Neelakanthi', role: 'Marketing Manager', text: '', photo: 'img/team/sreenu.webp' }],
@@ -50,13 +63,13 @@ export const SITE = {
     ],
   },
   corporate: {
-    title: 'Corporate tours and offsites', intro: 'Team offsites, reward trips and conferences, planned by one contact who handles the travel, the stay and the schedule.', photo: 'dubai-wide',
+    title: 'Corporate *tours* and offsites', intro: 'Team offsites, reward trips and conferences, planned by one contact who handles the travel, the stay and the schedule.', photo: 'dubai-wide',
     servicesTitle: 'What we plan',
     services: [{ name: 'Team offsites', text: 'One to four days within reach of your office, with time to work and time to switch off.' }, { name: 'Reward trips', text: 'Incentive travel for sales teams and partners, in India or abroad.' }, { name: 'Conferences', text: 'Halls, rooms, meals and transfers for meetings of any size.' }, { name: 'Workations', text: 'Longer stays with dependable internet and space to work.' }, { name: 'Cultural trips', text: 'Guided days that show a place properly, not just the bus-window version.' }],
     stepsTitle: 'How it works', steps: ['Tell us the headcount, dates, budget and what the trip is for.', 'We send two or three options with a written price per person.', 'You choose. We book, collect details and share the schedule.', 'One of us stays on call for the whole trip.'],
   },
   visa: {
-    title: 'Visa assistance in Hyderabad', intro: 'We tell you what to submit, check it before it goes in, and guide you through the appointment. The decision always rests with the embassy or consulate.',
+    title: 'Visa *assistance* in Hyderabad', intro: 'We tell you what to submit, check it before it goes in, and guide you through the appointment. The decision always rests with the embassy or consulate.',
     helpTitle: 'How we help', help: [{ name: 'Checklist', text: 'A document list for your destination, your job type and who is travelling.' }, { name: 'Form check', text: 'We read your application for gaps and mismatches before you submit.' }, { name: 'Appointments', text: 'Help with booking biometrics or interview slots where they are needed.' }, { name: 'Trip papers', text: 'Flight and hotel bookings, itinerary and insurance that match your application.' }],
     documentsTitle: 'What most tourist visas ask for', documents: ['A passport with enough validity left and blank pages', 'Recent photographs in the size the country asks for', 'Bank statements and income proof', 'Employment letter, or business registration', 'Return flights, hotel bookings and an itinerary', 'Travel insurance, where it is required'],
     countriesTitle: 'Visa help by country',
@@ -64,18 +77,18 @@ export const SITE = {
     questions: [{ q: 'Which countries let Indian passport holders in without a visa?', a: 'This changes often, sometimes within weeks. Ask us about your country and dates and we will check the current rule with the official source before you book.' }, { q: 'How early should I apply?', a: 'As early as the country allows. Popular seasons fill appointment slots first. Tell us your travel date and we will give you a realistic timeline.' }, { q: 'Can you guarantee a visa?', a: 'No, and nobody can. We make sure your application is complete and consistent, which is the part that is in your control.' }],
   },
   flights: {
-    title: 'Flights, checked by a person', intro: 'Tell us your route and dates. We compare fares and timings, including the baggage and change rules that the cheap ones hide.', helpTitle: 'Useful when',
+    title: '*Flights*, checked by a person', intro: 'Tell us your route and dates. We compare fares and timings, including the baggage and change rules that the cheap ones hide.', helpTitle: 'Useful when',
     help: [{ name: 'You are a group', text: 'Ten or more people on one booking, seated together where the airline allows it.' }, { name: 'You have a connection', text: 'Sensible layovers, and one ticket where possible so a delay is not your problem.' }, { name: 'You are booking a holiday', text: 'Flights, hotels and transfers timed to fit each other.' }],
   },
   shoot: {
-    title: 'A post-wedding shoot, on holiday', intro: 'For couples only. We add a photo session to your trip, at the place and the hour that suit you both.\n\nNo guests to greet, no schedule to keep. Just good light and the two of you.',
+    title: 'A post-wedding *shoot*, on holiday', intro: 'For couples only. We add a photo session to your trip, at the place and the hour that suit you both.\n\nNo guests to greet, no schedule to keep. Just good light and the two of you.',
     photoLeft: 'img/gallery/h12.webp', photoRight: 'img/gallery/h13.webp', homePhotoRight: 'img/gallery/h1.webp',
     stepsTitle: 'How it works', steps: ['Choose your destination, or ask us for one that photographs well in your month.', 'We suggest the spot and the time of day, and check whether it needs a permit.', 'You agree the length, number of photos and price in writing before you travel.', 'The shoot takes a morning or an evening. The rest of the holiday is yours.'],
     placesTitle: 'Where couples like to shoot', places: [{ name: 'Water and sand', text: 'Maldives, Andaman, Thailand' }, { name: 'Palaces', text: 'Udaipur, Jaipur, Mysore' }, { name: 'Snow', text: 'Gulmarg and Manali, December to February' }, { name: 'Tea hills', text: 'Munnar, Ooty, Darjeeling' }, { name: 'City lights', text: 'Dubai, Singapore' }],
     questions: [{ q: 'Is this only for newlyweds?', a: 'No. Any couple can book it, whether you married last month or are marking an anniversary.' }, { q: 'How much does it cost?', a: 'It depends on the place, the length and the number of edited photos. We quote it separately from your holiday, in writing.' }, { q: 'Who owns the photos?', a: 'You do. We will only share them on our website or social pages if you tell us we may.' }],
   },
   festivals: {
-    title: 'Festival holidays from Hyderabad', intro: 'Festival weeks are the busiest of the year for flights and hotels. Tell us early and you get the good rooms.', photo: 'msp1',
+    title: '*Festival* holidays from Hyderabad', intro: 'Festival weeks are the busiest of the year for flights and hotels. Tell us early and you get the good rooms.', photo: 'w-mysore',
     festivals: [
       { name: 'Dasara', text: 'See the Mysore Palace lit up and the Dasara procession. Hotels fill early, so book by August.', places: [{ destination: 'royal-mysore' }, { destination: 'royal-coorg' }] },
       { name: 'Diwali', text: 'Long weekends for lit-up Jaipur and the Golden Temple, or a break by the sea.', places: [{ destination: 'royal-rajasthan' }, { destination: 'royal-amritsar' }, { destination: 'royal-dubai' }] },
@@ -89,11 +102,11 @@ export const SITE = {
     cards: [['The Royal Tourism Gift Card', 'For anyone, for any reason'], ['Eternal Honeymoon', 'For newlyweds'], ['Two Hearts, One Journey', 'For an engagement'], ['Together, Always and Forever', 'For an anniversary'], ['Year of Endless Exploration', 'For a birthday'], ['Another Chapter of Joy', 'For a new arrival'], ['Partners in Pranks', 'For siblings and best friends'], ['Forever Wanderers', 'For the one who is never home']].map(([name, text]) => ({ name, text })),
   },
   lists: {
-    indiaTitle: 'India tour packages from Hyderabad', indiaIntro: 'Beaches, hills, temples and forts, planned from Hyderabad.', internationalTitle: 'International tour packages from Hyderabad', internationalIntro: 'Flights, stays, transfers and visa guidance, handled in one place.',
-    honeymoonTitle: 'Honeymoon packages from Hyderabad', honeymoonIntro: 'Private stays, unhurried days and someone to call if anything needs changing. Pick a place, then tell us what the two of you actually enjoy.', honeymoonPhoto: 'mdp2',
-    weekendTitle: 'Weekend trips from Hyderabad', weekendIntro: 'Short breaks of one to five days that do not use up your leave.', weekendPhoto: 'coo2',
-    whenTitle: 'When to go where', whenIntro: 'Pick your month first. These are the places where the weather is usually on your side.',
-    galleryTitle: 'Our travellers, their photos', galleryIntro: 'Couples, families and groups who travelled with us. Want yours here, or want one taken down? Email us.', blogTitle: 'Travel guides and stories',
+    indiaTitle: '*India* tour packages from Hyderabad', indiaIntro: 'Beaches, hills, temples and forts, planned from Hyderabad.', internationalTitle: '*International* tour packages from Hyderabad', internationalIntro: 'Flights, stays, transfers and visa guidance, handled in one place.',
+    honeymoonTitle: '*Honeymoon* packages from Hyderabad', honeymoonIntro: 'Private stays, unhurried days and someone to call if anything needs changing. Pick a place, then tell us what the two of you actually enjoy.', honeymoonPhoto: 'w-maldives',
+    weekendTitle: '*Weekend* trips from Hyderabad', weekendIntro: 'Short breaks of one to five days that do not use up your leave.', weekendPhoto: 'w-coorg',
+    whenTitle: 'When to go *where*', whenIntro: 'Pick your month first. These are the places where the weather is usually on your side.',
+    galleryTitle: 'Our travellers, their *photos*', galleryIntro: 'Couples, families and groups who travelled with us. Want yours here, or want one taken down? Email us.', blogTitle: 'Travel guides and stories',
     contactTitle: 'Talk to us', contactIntro: 'Call, message or walk in. You will speak to the people who plan the trips.',
   },
   reviews: { reviews: [
@@ -186,7 +199,7 @@ export const SECTIONS: Record<SectionKey, string> = { home: 'Homepage', seasons:
 
 /** Blank entries for lists, so "Add" works even when a list starts empty. */
 export const BLANK: Record<string, unknown> = { itinerary: { title: '', text: '' }, see: { name: '', text: '', photo: '' }, do: { name: '', text: '' } }
-export const DEST_SHAPE = { name: '', kind: 'domestic', tagline: '', about: '', hero: '', months: [1], daysMin: 3, daysMax: 5, gateway: '', eat: '', interests: [''], see: [BLANK.see], do: [BLANK.do] }
+export const DEST_SHAPE = { name: '', kind: 'domestic', tagline: '', about: '', hero: '', months: [1], daysMin: 3, daysMax: 5, gateway: '', videoLink: '', eat: '', interests: [''], see: [BLANK.see], do: [BLANK.do] }
 export const PACK_SHAPE = { name: '', destination: '', price: 0, nights: 0, days: 0, photo: '', itinerary: [BLANK.itinerary], inclusions: [''], exclusions: [''] }
 export const isPhoto = (k: string) => /photo|^hero$|^cover$/i.test(k)
 export const isLink = (k: string) => /link$/i.test(k)

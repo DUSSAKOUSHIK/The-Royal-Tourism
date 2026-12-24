@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { Crumbs, Enquiry, Faq, PageHead, Paras } from '../components/bits'
+import { Rich } from '../components/kit'
+import { Crumbs, Enquiry, Faq, PageHead, Paras, Stats } from '../components/bits'
 import { GalleryGrid } from '../components/Gallery'
 import { api } from '../lib/api'
 import { type Post, asset, telOf, url, useBiz, useContent } from '../lib/content'
@@ -15,7 +16,7 @@ export const NotFound = () => (
 
 export const Corporate = () => {
   const p = useContent().site.corporate
-  return <><Crumbs items={[['Corporate']]} /><PageHead title={p.title} photo={p.photo}><Paras text={p.intro} lead /></PageHead>
+  return <><Crumbs items={[['Corporate']]} /><PageHead title={p.title} video="/video/festive.mp4" poster="img/video/festive.webp"><Paras text={p.intro} lead /></PageHead>
     <section className="wrap split"><h2>{p.servicesTitle}</h2><List items={p.services} /></section>
     <section className="band"><div className="wrap split"><h2>{p.stepsTitle}</h2><Steps items={p.steps} /></div></section>
     <Enquiry title="Plan a team trip" topic="Corporate tour" /></>
@@ -23,7 +24,7 @@ export const Corporate = () => {
 
 export const Visa = () => {
   const p = useContent().site.visa
-  return <><Crumbs items={[['Visa']]} /><PageHead title={p.title}><Paras text={p.intro} lead /></PageHead>
+  return <><Crumbs items={[['Visa']]} /><PageHead title={p.title} video="/video/sky.mp4" poster="img/video/sky.webp"><Paras text={p.intro} lead /></PageHead>
     <section className="wrap countries"><h2>{p.countriesTitle}</h2><ul>{p.countries.map(v => <li key={v.name}><Link to={`/visa/${visaSlug(v.name)}`}>{v.name}</Link></li>)}</ul></section>
     <section className="wrap split"><h2>{p.helpTitle}</h2><List items={p.help} /></section>
     <section className="band"><div className="wrap split"><h2>{p.documentsTitle}</h2><ul className="ticks">{p.documents.map(x => <li key={x}>{x}</li>)}</ul></div></section>
@@ -45,13 +46,14 @@ export const VisaCountry = () => {
 
 export const Flights = () => {
   const p = useContent().site.flights
-  return <><Crumbs items={[['Flights']]} /><PageHead title={p.title}><Paras text={p.intro} lead /></PageHead><section className="wrap split"><h2>{p.helpTitle}</h2><List items={p.help} /></section><Enquiry title="Send your route" topic="Flights" /></>
+  return <><Crumbs items={[['Flights']]} /><PageHead title={p.title} video="/video/sky.mp4" poster="img/video/sky.webp"><Paras text={p.intro} lead /></PageHead><section className="wrap split"><h2>{p.helpTitle}</h2><List items={p.help} /></section><Enquiry title="Send your route" topic="Flights" /></>
 }
 
 export const Shoot = () => {
-  const p = useContent().site.shoot
+  const { shoot: p, home } = useContent().site
   return <><Crumbs items={[['Post-wedding shoot']]} />
-    <section className="shoot page"><div className="wrap"><div className="shoot-photos"><img src={asset(p.photoLeft)} width="589" height="760" alt="A couple photographed on holiday" /><img src={asset(p.photoRight)} width="589" height="760" alt="A couple photographed on the water" /></div><div><h1>{p.title}</h1><Paras text={p.intro} lead /></div></div></section>
+    <PageHead title={p.title} video={home.shootVideoLink} poster={home.shootPosterPhoto}><Paras text={p.intro} lead /></PageHead>
+    <section className="wrap shoot-photos"><img src={asset(p.photoLeft)} width="589" height="760" alt="A couple photographed on holiday" /><img src={asset(p.photoRight)} width="589" height="760" alt="A couple photographed on the water" /></section>
     <section className="wrap split"><h2>{p.stepsTitle}</h2><Steps items={p.steps} /></section>
     <section className="band"><div className="wrap split"><h2>{p.placesTitle}</h2><List items={p.places} /></div></section>
     <Faq title="Shoot questions" items={p.questions} /><Enquiry title="Plan a shoot into your trip" topic="Post-wedding shoot" /></>
@@ -68,10 +70,10 @@ export const GalleryPage = () => { const l = useContent().site.lists; return <><
 export const About = () => {
   const { about: p, reviews, home } = useContent().site
   return <><Crumbs items={[['About us']]} />
-    <section className="wrap story top-story"><img className="shield-cut" src={asset(p.founderPhoto)} width="374" height="381" alt={p.founderName} /><div><h1>{p.title}</h1><Paras text={p.text} lead /><p><strong>{p.founderName}</strong><br />{p.founderRole}</p></div></section>
+    <section className="wrap story top-story"><img className="shield-cut" src={asset(p.founderPhoto)} width="374" height="381" alt={p.founderName} /><div><h1><Rich t={p.title} /></h1><Paras text={p.text} lead /><Stats items={home.stats} /><p><strong>{p.founderName}</strong><br />{p.founderRole}</p></div></section>
     <section className="band"><div className="wrap"><h2>{p.teamTitle}</h2><ul className="team">{p.team.map(m => <li key={m.name}>{m.photo && <img src={asset(m.photo)} width="400" height="400" loading="lazy" alt="" />}<h3>{m.name}</h3><p>{m.role}</p>{m.text && <p>{m.text}</p>}</li>)}</ul></div></section>
-    {p.work.length > 0 && <section className="wrap work"><div className="sec-head"><h2>{p.workTitle}</h2><p>{p.workText} <Link to="/gallery">See the full gallery</Link></p></div><ul>{p.work.map(w => <li key={w.title}>{w.photo && <img src={asset(/[/:]/.test(w.photo) ? w.photo : `img/places/${w.photo}.webp`)} loading="lazy" width="760" height="570" alt="" />}<h3>{w.title}</h3><p>{w.text}</p>{w.by && <p>Planned by {w.by}</p>}</li>)}</ul></section>}
-    <section className="wrap reviews"><h2>{home.reviewsTitle}</h2><div className="review-row">{reviews.reviews.map(r => <figure key={r.name}><blockquote>{r.text}</blockquote><figcaption>{r.name}</figcaption></figure>)}</div></section><Enquiry /></>
+    {p.work.length > 0 && <section className="wrap work"><div className="sec-head"><h2>{p.workTitle}</h2><p>{p.workText} <Link to="/gallery">See the full gallery</Link></p></div><ul>{p.work.map(w => <li key={w.title}>{w.photo && <span className="ph"><img src={asset(/[/:]/.test(w.photo) ? w.photo : `img/places/${w.photo}.webp`)} loading="lazy" width="760" height="570" alt="" /></span>}<h3>{w.title}</h3><p>{w.text}</p>{w.by && <p>Planned by {w.by}</p>}</li>)}</ul></section>}
+    <section className="wrap reviews about-praise"><h2><Rich t={home.reviewsTitle} /></h2><div className="review-row">{reviews.reviews.map(r => <figure key={r.name}><blockquote>{r.text}</blockquote><figcaption>{r.name}</figcaption></figure>)}</div></section><Enquiry /></>
 }
 
 export const Contact = () => {
@@ -84,7 +86,7 @@ const cover = (p: Post) => asset(/[/:]/.test(p.cover) ? p.cover : `img/${p.cover
 const day = (s: string) => new Date(s + 'T00:00:00Z').toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
 export const Blog = () => {
   const c = useContent()
-  return <><Crumbs items={[['Blog']]} /><PageHead title={c.site.lists.blogTitle} /><ul className="wrap posts all">{c.posts.map(p => <li key={p.slug}><Link to={`/blogs/${p.slug}`}><img src={cover(p)} width="776" height="576" loading="lazy" alt="" /><h2>{p.title}</h2><p>{p.description}</p></Link></li>)}</ul></>
+  return <><Crumbs items={[['Blog']]} /><PageHead title={c.site.lists.blogTitle} /><ul className="wrap posts all">{c.posts.map(p => <li key={p.slug}><Link to={`/blogs/${p.slug}`}><span className="ph"><img src={cover(p)} width="776" height="576" loading="lazy" alt="" /></span><h2>{p.title}</h2><p>{p.description}</p></Link></li>)}</ul></>
 }
 
 /** Admin text to elements. Plain text only: ## headings, - lists, blank-line paragraphs, [label](link). Never raw HTML. */

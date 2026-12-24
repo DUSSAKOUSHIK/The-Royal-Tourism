@@ -2,10 +2,15 @@ import { type ReactNode, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { type Destination, MONTHS, PREVIEW, type Pack, duration, fromPrice, inr, monthRange, place, url, useBiz, useContent } from '../lib/content'
 import { api } from '../lib/api'
+import { BgVideo, Rich } from './kit'
+import skyFront from '../art/skyline.svg'
 
+/** Photos named w-… are 1400 x 900 with a 720 px copy; the rest are 776 x 576 with a 400 px copy. */
+export const isWide = (id?: string | null) => !!id && id.startsWith('w-')
 export const Img = ({ id, alt, sizes = '(min-width: 900px) 400px, 92vw', eager }: { id: string; alt: string; sizes?: string; eager?: boolean }) => {
-  const own = PREVIEW || /[/:]/.test(id)
-  return <img src={place(id)} srcSet={own || id === 'dubai-wide' ? undefined : `${place(id, true)} 400w, ${place(id)} 776w`} sizes={sizes} alt={alt} width="776" height="576" loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : undefined} />
+  const own = PREVIEW || /[/:]/.test(id), wide = isWide(id)
+  const set = own || id === 'dubai-wide' ? undefined : wide ? `${place(id, true)} 720w, ${place(id)} 1400w` : `${place(id, true)} 400w, ${place(id)} 776w`
+  return <img src={place(id)} srcSet={set} sizes={sizes} alt={alt} width={wide ? 1400 : 776} height={wide ? 900 : 576} loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : undefined} decoding="async" />
 }
 
 export const PackRow = ({ p, d, h = 'h3' }: { p: Pack; d: Destination; h?: 'h2' | 'h3' }) => {
@@ -13,9 +18,10 @@ export const PackRow = ({ p, d, h = 'h3' }: { p: Pack; d: Destination; h?: 'h2' 
   return (
     <li className="pack">
       <Link to={url.pack(p, d)}>
-        <Img id={p.photo} alt="" sizes="(min-width: 700px) 220px, 34vw" />
-        <div><H>{p.name}</H><p>{duration(p)}</p></div>
-        <p className="price"><span>from</span> {inr(p.price)}<small>per person</small></p>
+        <span className="ph"><Img id={p.photo} alt="" sizes="(min-width: 1000px) 400px, (min-width: 600px) 46vw, 92vw" /><span className="pack-where">{d.name}</span></span>
+        <H>{p.name}</H>
+        <p className="pack-len">{duration(p)}</p>
+        <span className="tag"><span>{inr(p.price)} <small>per person</small></span><b>View trip</b></span>
       </Link>
     </li>
   )
@@ -28,11 +34,11 @@ export const DestGrid = ({ items, h = 'h2' }: { items: Destination[]; h?: 'h2' |
       {items.map((d, i) => {
         const p = fromPrice(c, d.slug)
         return (
-          <li key={d.slug} className={d.hero ? '' : 'no-photo'}>
+          <li key={d.slug}>
             <Link to={url.dest(d)}>
-              {d.hero && <Img id={d.hero} alt="" eager={i < 2} sizes="(min-width: 1000px) 380px, (min-width: 600px) 46vw, 92vw" />}
+              {d.hero ? <span className="ph"><Img id={d.hero} alt="" eager={i < 2} sizes="(min-width: 1000px) 400px, (min-width: 600px) 46vw, 92vw" /></span> : <span className="ph no-hero"><img src={skyFront} alt="" loading="lazy" /></span>}
               <H>{d.name}</H>
-              <p>{monthRange(d.months)}, {d.daysMin} to {d.daysMax} days</p>
+              <p>Best {monthRange(d.months)}. {d.daysMin} to {d.daysMax} days.</p>
               <p className="price">{p ? <><span>from</span> {inr(p)}</> : 'Priced on request'}</p>
             </Link>
           </li>
@@ -42,16 +48,22 @@ export const DestGrid = ({ items, h = 'h2' }: { items: Destination[]; h?: 'h2' |
   )
 }
 
-export const Faq = ({ items, title = 'Questions people ask us' }: { items: { q: string; a: string }[]; title?: string }) => (
-  <section className="wrap faq"><h2>{title}</h2><div>{items.map(x => <details key={x.q}><summary>{x.q}</summary><p>{x.a}</p></details>)}</div></section>
+export const Faq = ({ items, title = 'Questions people *ask*' }: { items: { q: string; a: string }[]; title?: string }) => (
+  <section className="wrap faq"><h2><Rich t={title} /></h2><div>{items.map(x => <details key={x.q}><summary>{x.q}</summary><p>{x.a}</p></details>)}</div></section>
 )
 
 export const Crumbs = ({ items }: { items: [string, string?][] }) => (
   <nav className="crumbs wrap" aria-label="Breadcrumb"><ol><li><Link to="/">Home</Link></li>{items.map(([n, to]) => <li key={n}>{to ? <Link to={to}>{n}</Link> : <span aria-current="page">{n}</span>}</li>)}</ol></nav>
 )
 
-export const PageHead = ({ title, children, photo, alt = '' }: { title: string; children?: ReactNode; photo?: string | null; alt?: string }) => (
-  <section className={`head${photo ? ' has-photo' : ''}`}><div className="wrap"><div className="head-text"><h1>{title}</h1>{children}</div>{photo && <div className="head-photo"><Img id={photo} alt={alt} eager sizes="(min-width: 900px) 620px, 100vw" /></div>}</div></section>
+/** A film or a wide photo becomes a full-width cover with the title on it; a smaller photo sits beside the text; with neither, a pink sky. */
+export const PageHead = ({ title, children, photo, alt = '', crumbs, video, poster }: { title: string; children?: ReactNode; photo?: string | null; alt?: string; crumbs?: ReactNode; video?: string; poster?: string }) => isWide(photo) || video ? (
+  <section className="cover">
+    <div className="cover-photo">{poster || !photo ? <BgVideo eager src={video} poster={poster} /> : <><Img id={photo} alt={alt} eager sizes="100vw" />{video && <BgVideo src={video} />}</>}<div className="wrap cover-text">{crumbs}<h1><Rich t={title} /></h1></div></div>
+    {children && <div className="wrap cover-more"><div className="head-text">{children}</div></div>}
+  </section>
+) : (
+  <>{crumbs}<section className={`head${photo ? ' has-photo' : ' is-sky'}`}><div className="wrap"><div className="head-text"><h1><Rich t={title} /></h1>{children}</div>{photo && <div className="head-photo"><Img id={photo} alt={alt} eager sizes="(min-width: 900px) 620px, 100vw" /></div>}</div></section></>
 )
 
 export const Paras = ({ text, lead }: { text: string; lead?: boolean }) => <>{text.split(/\n{2,}/).filter(Boolean).map((t, i) => <p key={i} className={lead && !i ? 'lead' : undefined}>{t}</p>)}</>
@@ -70,9 +82,10 @@ export const Enquiry = ({ title, dest = '', topic }: { title?: string; dest?: st
   }
   return (
     <section className="ask" id="enquire">
+      <BgVideo src={h.askVideoLink} poster={h.askPosterPhoto} />
       <div className="wrap">
         <div className="ask-side">
-          <h2>{title ?? h.enquiryTitle}</h2>
+          <h2><Rich t={title ?? h.enquiryTitle} /></h2>
           <Paras text={h.enquiryText} />
           <p><a href={biz.tel}>{biz.phone}</a>{biz.phone2 && <><br /><a href={biz.tel2}>{biz.phone2}</a></>}</p>
         </div>
@@ -96,3 +109,5 @@ export const Enquiry = ({ title, dest = '', topic }: { title?: string; dest?: st
     </section>
   )
 }
+
+export const Stats = ({ items }: { items: { value: string; label: string }[] }) => items.length ? <ul className="stats">{items.map(s => <li key={s.label}><strong>{s.value}</strong><span>{s.label}</span></li>)}</ul> : null

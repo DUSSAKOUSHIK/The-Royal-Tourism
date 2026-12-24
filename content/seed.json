@@ -15,7 +15,7 @@
    "daysMin": 3,
    "daysMax": 5,
    "gateway": "Dabolim (GOI) or Mopa (GOX) airport",
-   "hero": "gp3",
+   "hero": "w-goa",
    "see": [
     {
      "name": "Palolem Beach",
@@ -52,7 +52,8 @@
     "Beach",
     "Couples",
     "Weekend"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-kerala",
@@ -72,7 +73,7 @@
    "daysMin": 5,
    "daysMax": 7,
    "gateway": "Kochi airport (COK)",
-   "hero": "kp1",
+   "hero": "w-kerala",
    "see": [
     {
      "name": "Alleppey backwaters",
@@ -110,7 +111,8 @@
     "Beach",
     "Couples",
     "Family"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-himachal-pradesh",
@@ -130,7 +132,7 @@
    "daysMin": 6,
    "daysMax": 8,
    "gateway": "Chandigarh airport (IXC), then by road; Kullu (KUU) for Manali",
-   "hero": "hpp2",
+   "hero": "w-himachal-pradesh",
    "see": [
     {
      "name": "Manali",
@@ -168,7 +170,8 @@
     "Snow",
     "Couples",
     "Family"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-jammu-kashmir",
@@ -191,7 +194,7 @@
    "daysMin": 5,
    "daysMax": 7,
    "gateway": "Srinagar airport (SXR)",
-   "hero": "jkp2",
+   "hero": "w-jammu-kashmir",
    "see": [
     {
      "name": "Dal Lake",
@@ -230,7 +233,8 @@
     "Couples",
     "Family",
     "Pilgrimage"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-ladakh",
@@ -247,7 +251,7 @@
    "daysMin": 6,
    "daysMax": 8,
    "gateway": "Leh airport (IXL)",
-   "hero": "lp1",
+   "hero": "w-ladakh",
    "see": [
     {
      "name": "Pangong Lake",
@@ -284,7 +288,8 @@
     "Hills",
     "Adventure",
     "Groups"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-delhi-agra-jaipur",
@@ -339,7 +344,8 @@
    "interests": [
     "Heritage",
     "Family"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-rajasthan",
@@ -395,7 +401,8 @@
     "Heritage",
     "Family",
     "Couples"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-coorg",
@@ -414,7 +421,7 @@
    "daysMin": 3,
    "daysMax": 4,
    "gateway": "Mysuru by rail or Kannur airport (CNN), then by road",
-   "hero": "coo2",
+   "hero": "w-coorg",
    "see": [
     {
      "name": "Abbey Falls",
@@ -451,7 +458,8 @@
     "Hills",
     "Couples",
     "Weekend"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-andaman",
@@ -508,7 +516,8 @@
     "Couples",
     "Family",
     "Adventure"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-kodaikanal",
@@ -527,7 +536,7 @@
    "daysMin": 3,
    "daysMax": 4,
    "gateway": "Madurai airport (IXM), then by road",
-   "hero": "kkp2",
+   "hero": "w-kodaikanal",
    "see": [
     {
      "name": "Kodaikanal Lake",
@@ -564,7 +573,8 @@
     "Hills",
     "Couples",
     "Weekend"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-mysore",
@@ -583,7 +593,7 @@
    "daysMin": 2,
    "daysMax": 3,
    "gateway": "Mysuru by rail, or Bengaluru airport (BLR) and by road",
-   "hero": "msp1",
+   "hero": "w-mysore",
    "see": [
     {
      "name": "Mysore Palace",
@@ -620,7 +630,8 @@
     "Heritage",
     "Family",
     "Weekend"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-ooty",
@@ -639,7 +650,7 @@
    "daysMin": 3,
    "daysMax": 5,
    "gateway": "Coimbatore airport (CJB), then by road",
-   "hero": "oo3",
+   "hero": "w-ooty",
    "see": [
     {
      "name": "Botanical Gardens",
@@ -677,7 +688,8 @@
     "Couples",
     "Family",
     "Weekend"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-wayanad",
@@ -696,7 +708,7 @@
    "daysMin": 3,
    "daysMax": 4,
    "gateway": "Kozhikode airport (CCJ), then by road",
-   "hero": "wayp2",
+   "hero": "w-wayanad",
    "see": [
     {
      "name": "Meenmutty Waterfalls",
@@ -733,7 +745,8 @@
     "Hills",
     "Adventure",
     "Weekend"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-amritsar",
@@ -752,7 +765,7 @@
    "daysMin": 2,
    "daysMax": 3,
    "gateway": "Amritsar airport (ATQ)",
-   "hero": "amp1",
+   "hero": "w-amritsar",
    "see": [
     {
      "name": "Golden Temple",
@@ -789,7 +802,8 @@
     "Pilgrimage",
     "Heritage",
     "Family"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-darjeeling-gangtok",
@@ -807,7 +821,7 @@
    "daysMin": 6,
    "daysMax": 7,
    "gateway": "Bagdogra airport (IXB), then by road",
-   "hero": "dgp2",
+   "hero": "w-darjeeling-gangtok",
    "see": [
     {
      "name": "Tiger Hill",
@@ -844,7 +858,8 @@
     "Hills",
     "Family",
     "Couples"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-tirupati",
@@ -863,7 +878,7 @@
    "daysMin": 1,
    "daysMax": 3,
    "gateway": "Tirupati airport (TIR) or by rail",
-   "hero": "tpp1",
+   "hero": "w-tirupati",
    "see": [
     {
      "name": "Tirumala Venkateswara Temple",
@@ -900,7 +915,8 @@
     "Pilgrimage",
     "Family",
     "Weekend"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-shirdi",
@@ -919,7 +935,7 @@
    "daysMin": 1,
    "daysMax": 3,
    "gateway": "Shirdi airport (SAG) or Sainagar Shirdi by rail",
-   "hero": "sp1",
+   "hero": "w-shirdi",
    "see": [
     {
      "name": "Sai Baba Temple",
@@ -956,7 +972,8 @@
     "Pilgrimage",
     "Family",
     "Weekend"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-mumbai",
@@ -973,7 +990,7 @@
    "daysMin": 2,
    "daysMax": 4,
    "gateway": "Mumbai airport (BOM)",
-   "hero": null,
+   "hero": "w-mumbai",
    "see": [
     {
      "name": "Gateway of India",
@@ -1010,7 +1027,8 @@
     "Heritage",
     "Family",
     "Weekend"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-hyderabad",
@@ -1065,7 +1083,8 @@
     "Heritage",
     "Family",
     "Weekend"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-bali",
@@ -1085,7 +1104,7 @@
    "daysMin": 5,
    "daysMax": 7,
    "gateway": "Denpasar airport (DPS)",
-   "hero": "bap1",
+   "hero": "w-bali",
    "see": [
     {
      "name": "Tanah Lot Temple",
@@ -1122,7 +1141,8 @@
     "Beach",
     "Couples",
     "Adventure"
-   ]
+   ],
+   "videoLink": "/video/monsoon.mp4"
   },
   {
    "slug": "royal-malaysia",
@@ -1141,7 +1161,7 @@
    "daysMin": 5,
    "daysMax": 7,
    "gateway": "Kuala Lumpur airport (KUL)",
-   "hero": "ml4",
+   "hero": "w-malaysia",
    "see": [
     {
      "name": "Cameron Highlands",
@@ -1178,7 +1198,8 @@
     "City",
     "Family",
     "Hills"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-singapore",
@@ -1197,7 +1218,7 @@
    "daysMin": 4,
    "daysMax": 6,
    "gateway": "Changi airport (SIN)",
-   "hero": "sp2",
+   "hero": "w-singapore",
    "see": [
     {
      "name": "Marina Bay Sands",
@@ -1233,7 +1254,8 @@
    "interests": [
     "City",
     "Family"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-maldives",
@@ -1252,7 +1274,7 @@
    "daysMin": 4,
    "daysMax": 5,
    "gateway": "Malé airport (MLE), then speedboat or seaplane",
-   "hero": "mdp2",
+   "hero": "w-maldives",
    "see": [
     {
      "name": "Malé City",
@@ -1288,7 +1310,8 @@
    "interests": [
     "Beach",
     "Couples"
-   ]
+   ],
+   "videoLink": "/video/summer.mp4"
   },
   {
    "slug": "royal-sri-lanka",
@@ -1305,7 +1328,7 @@
    "daysMin": 5,
    "daysMax": 7,
    "gateway": "Colombo airport (CMB)",
-   "hero": "sl4",
+   "hero": "w-sri-lanka",
    "see": [
     {
      "name": "Galle Fort",
@@ -1343,7 +1366,8 @@
     "Hills",
     "Heritage",
     "Family"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-dubai",
@@ -1361,7 +1385,7 @@
    "daysMin": 5,
    "daysMax": 6,
    "gateway": "Dubai airport (DXB)",
-   "hero": "dbp1",
+   "hero": "w-dubai",
    "see": [
     {
      "name": "Burj Al Arab",
@@ -1398,7 +1422,8 @@
     "City",
     "Family",
     "Couples"
-   ]
+   ],
+   "videoLink": "/video/festive.mp4"
   },
   {
    "slug": "royal-bangkok",
@@ -1415,7 +1440,7 @@
    "daysMin": 4,
    "daysMax": 5,
    "gateway": "Bangkok airport (BKK or DMK)",
-   "hero": "bkp1",
+   "hero": "w-bangkok",
    "see": [
     {
      "name": "Wat Arun",
@@ -1452,7 +1477,8 @@
     "City",
     "Family",
     "Groups"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-europe",
@@ -1508,7 +1534,8 @@
     "Heritage",
     "Couples",
     "Family"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-thailand",
@@ -1526,7 +1553,7 @@
    "daysMin": 5,
    "daysMax": 7,
    "gateway": "Bangkok (BKK) or Phuket (HKT) airport",
-   "hero": "tlp3",
+   "hero": "w-thailand",
    "see": [
     {
      "name": "Phi Phi Islands",
@@ -1564,7 +1591,8 @@
     "City",
     "Couples",
     "Groups"
-   ]
+   ],
+   "videoLink": ""
   },
   {
    "slug": "royal-vietnam",
@@ -1582,7 +1610,7 @@
    "daysMin": 6,
    "daysMax": 8,
    "gateway": "Hanoi (HAN), Da Nang (DAD) or Ho Chi Minh City (SGN) airport",
-   "hero": "vp1",
+   "hero": "w-vietnam",
    "see": [
     {
      "name": "Halong Bay",
@@ -1619,7 +1647,8 @@
     "Heritage",
     "City",
     "Couples"
-   ]
+   ],
+   "videoLink": ""
   }
  ],
  "packages": [
@@ -1969,7 +1998,7 @@
    "slug": "sailing-with-cordelia-a-luxurious-cruise-experience",
    "title": "Your first Cordelia cruise: what to expect on board",
    "description": "Thinking about a Cordelia cruise from India? What a first-timer should know about cabins, food, shore time, packing and when to book.",
-   "cover": "mdp2",
+   "cover": "w-maldives",
    "date": "2025-09-03",
    "destination": "royal-andaman",
    "author": "The Royal Tourism team",
