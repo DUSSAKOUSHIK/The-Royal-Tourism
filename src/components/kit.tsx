@@ -1,5 +1,6 @@
 import { type ReactNode, useEffect, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { siWhatsapp } from 'simple-icons'
 import { PREVIEW, asset } from '../lib/content'
 import skyBack from '../art/skyline-back.svg'
 import skyFront from '../art/skyline.svg'
@@ -21,7 +22,7 @@ const ICONS: Record<string, ReactNode> = {
   more: <><circle className="i2" cx="16" cy="16" r="12" /><circle className="i1" cx="10.5" cy="16" r="2" /><circle className="i1" cx="16" cy="16" r="2" /><circle className="i1" cx="21.5" cy="16" r="2" /></>,
   home: <><path className="i2" d="M7 14h18v13H7Z" /><path className="i3" d="M16 4 3 15l2 2L16 8l11 9 2-2Z" /><rect className="i1" x="13" y="19" width="6" height="8" rx="1" /></>,
   phone: <path className="i3" d="M10 4 6 6c-2 8 9 21 18 21l3-4-6-5-3 2c-2-1-5-4-6-7l2-3Z" />,
-  chat: <><path className="i5" d="M16 4a12 12 0 0 0-10.4 18L4 28l6.2-1.600A12 12 0 1 0 16 4Z" /><path fill="#fff" d="M12.4 10c-.5 0-1.7.8-1.7 2.7 0 3.5 5.3 8.3 8.6 8.3 1.7 0 2.7-1 2.7-2.4 0-.8-2.8-2-3.3-2l-1.3 1.400c-1.3-.5-2.6-1.7-3.2-3l1-1.300c.2-.6-1-3.7-1.7-3.700Z" /></>,
+  chat: <path className="i5" transform="translate(3 3) scale(1.083)" d={siWhatsapp.path} />,
 }
 export const Icon = ({ n }: { n: string }) => <svg className="icon" viewBox="0 0 32 32" aria-hidden="true">{ICONS[n] ?? ICONS.holidays}</svg>
 export const iconFor = (link: string) => /corporate/.test(link) ? 'corporate' : /visa/.test(link) ? 'visa' : /flight/.test(link) ? 'flights' : /gallery/.test(link) ? 'gallery' : 'holidays'
