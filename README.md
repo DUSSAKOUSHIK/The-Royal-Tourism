@@ -59,3 +59,10 @@ Admin, then Bulk upload. Export packages, destinations or blogs from the old MyS
 | `server/` | Pages, API, admin sign-in, sitemap, redirects |
 
 Old web addresses are unchanged. The encrypted `/category/...` links from the old sitemap now answer "410 Gone".
+
+## Background videos
+
+Files are in `public/video` (a 1280 px copy and a `-s` copy for phones). The first frame of each is in `public/img/video`.
+Source: Mixkit, clips 4204 (sky), 48485 (winter), 2883 (summer), 16132 (monsoon), 31005 (festive) and 48681 (couple), trimmed, looped and recoloured. Free for commercial use under the Mixkit License: https://mixkit.co/license/
+To change one, upload an MP4 to Cloudinary and paste its link in Admin, Pages, Homepage or Seasons. Keep each under about 2 MB.
+Partner and cruise logos in `public/img/partners` come from the current website. Confirm the client may still show each one.

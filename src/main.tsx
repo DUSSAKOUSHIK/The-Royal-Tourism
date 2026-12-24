@@ -1,4 +1,5 @@
-import '@fontsource/marcellus/latin-400.css'
+import '@fontsource-variable/montserrat/wght.css'
+import '@fontsource/yellowtail/latin-400.css'
 import '@fontsource-variable/albert-sans/wght.css'
 import './styles.css'
 import { useEffect, useRef } from 'react'

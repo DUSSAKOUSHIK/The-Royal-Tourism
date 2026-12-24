@@ -69,6 +69,8 @@ export const createCrest = async (canvas: HTMLCanvasElement, box: HTMLElement, u
     // Give up and show the SVG if this machine cannot keep about 20 frames a second.
     if (last && now - last < 400 && seen < 90) { seen++; if (seen > 10 && now - last > 50) slow++; if (slow > 25) { stop(); return ev.onSlow() } }
     const dt = Math.min((now - last) / 1000 || 0.016, 0.05); last = now; t += dt
+    // A slow sweep of light across the enamel.
+    sun.position.set(-2.5 + Math.sin(t * 0.45) * 3.6, 3.5 + Math.cos(t * 0.3), 5)
     const k = 1 - Math.exp(-dt * 6)
     crest.rotation.y += (aim.x * 0.42 + Math.sin(t * 0.55) * 0.16 - 0.1 - crest.rotation.y) * k
     crest.rotation.x += (-aim.y * 0.26 + Math.cos(t * 0.45) * 0.035 - crest.rotation.x) * k

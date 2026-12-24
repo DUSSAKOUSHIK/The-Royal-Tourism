@@ -4,7 +4,7 @@ import type { Site } from './site'
 export type Place = { name: string; text: string; photo: string | null }
 export type Destination = {
   slug: string; kind: 'domestic' | 'international'; name: string; tagline: string; about: string
-  months: number[]; daysMin: number; daysMax: number; gateway: string; hero: string | null
+  months: number[]; daysMin: number; daysMax: number; gateway: string; hero: string | null; videoLink?: string
   see: Place[]; do: { name: string; text: string }[]; eat: string; interests: string[]
 }
 export type Pack = {

@@ -12,7 +12,7 @@ export const Kind = ({ kind }: { kind: 'domestic' | 'international' }) => {
   return (
     <>
       <Crumbs items={[[india ? 'India' : 'International']]} />
-      <PageHead title={india ? t.indiaTitle : t.internationalTitle}>
+      <PageHead title={india ? t.indiaTitle : t.internationalTitle} photo={india ? 'w-himachal-pradesh' : undefined} video={india ? undefined : '/video/sky.mp4'} poster={india ? undefined : 'img/video/sky.webp'}>
         <p>{india ? t.indiaIntro : t.internationalIntro} {list.length > 0 && `${list.length} packages, starting at ${inr(low)} per person.`}</p>
       </PageHead>
       <div className="wrap"><DestGrid items={ds} /></div>
@@ -30,7 +30,7 @@ export const DestinationPage = () => {
   return (
     <>
       <Crumbs items={[[d.kind === 'domestic' ? 'India' : 'International', `/holidays/${d.kind}`], [d.name]]} />
-      <PageHead title={`${d.name} tour packages from Hyderabad`} photo={d.hero} alt={d.name}>
+      <PageHead title={`*${d.name}* tour packages from Hyderabad`} photo={d.hero} alt={d.name} video={d.videoLink || undefined}>
         <p className="lead">{d.about}</p>
         <p className="head-cta"><a className="btn" href="#enquire" onClick={e => { e.preventDefault(); document.getElementById('enquire')?.scrollIntoView({ behavior: 'smooth' }) }}>Plan my {d.name} trip</a><a href={biz.wa(`Hi Royal Tourism, I would like to plan a trip to ${d.name}.`)} target="_blank" rel="noopener">Ask on WhatsApp</a></p>
       </PageHead>
@@ -40,9 +40,11 @@ export const DestinationPage = () => {
       </dl>
         <ol className="wrap year" aria-label={`Best months for ${d.name}`}>{MONTHS.map((m, i) => <li key={m} className={d.months.includes(i + 1) ? 'good' : ''}><Link to={url.month(i + 1)}><abbr title={m}>{m.slice(0, 3)}</abbr><span className="sr">{d.months.includes(i + 1) ? ' good time' : ' off season'}</span></Link></li>)}</ol>
       </section>
-      <section className="wrap packs-home"><div className="sec-head"><h2>{packs.length ? `${d.name} packages` : `Build your ${d.name} trip`}</h2>{!packs.length && <p>We do not have a fixed package for {d.name}. Tell us your dates and who is coming, and we will write one for you.</p>}</div>
-        {packs.length > 0 && <ul className="packs">{packs.map(x => <PackRow key={x.slug} p={x} d={d} />)}</ul>}</section>
-      {d.see.length > 0 && <section className="wrap see"><h2>What to see in {d.name}</h2><ul>{d.see.map(s => <li key={s.name} className={s.photo ? '' : 'no-photo'}>{s.photo && <Img id={s.photo} alt={s.name} />}<h3>{s.name}</h3><p>{s.text}</p></li>)}</ul></section>}
+      {packs.length > 0 ? <section className="wrap packs-home"><div className="sec-head"><h2>{d.name} packages</h2><p>Prices are per person. Change the hotels, days or route and we reprice it.</p></div>
+        <ul className="packs">{packs.map(x => <PackRow key={x.slug} p={x} d={d} />)}</ul></section>
+        : <section className="wrap custom"><div><h2>Your {d.name} trip, written for you</h2><p>There is no fixed {d.name} package, because most people want their own dates, hotels and pace. Tell us when you want to go and who is coming. We send back a day-by-day plan and a written price, usually the same day.</p></div>
+          <p className="head-cta"><a className="btn" href="#enquire" onClick={e => { e.preventDefault(); document.getElementById('enquire')?.scrollIntoView({ behavior: 'smooth' }) }}>Ask for a {d.name} plan</a><a href={biz.wa(`Hi Royal Tourism, I would like a plan for ${d.name}.`)} target="_blank" rel="noopener">Ask on WhatsApp</a></p></section>}
+      {d.see.length > 0 && <section className="wrap see"><h2>What to see in {d.name}</h2><ul>{[...d.see].sort((a, b) => +!a.photo - +!b.photo).map(s => <li key={s.name} className={s.photo ? '' : 'no-photo'}>{s.photo && <span className="ph"><Img id={s.photo} alt={s.name} /></span>}<h3>{s.name}</h3><p>{s.text}</p></li>)}</ul></section>}
       <section className="wrap do">{d.do.length > 0 && <div><h2>Things to do</h2><dl>{d.do.map(x => <div key={x.name}><dt>{x.name}</dt><dd>{x.text}</dd></div>)}</dl></div>}<div className="eat"><h2>What to eat</h2><p>{d.eat}</p>{review && <figure><blockquote>{review.text}</blockquote><figcaption>{review.name}</figcaption></figure>}</div></section>
       <Faq title={`${d.name} trip questions`} items={faqFor(c, d)} />
       {near.length > 0 && <section className="wrap near"><h2>You might also like</h2><DestGrid items={near} h="h3" /></section>}
@@ -59,7 +61,7 @@ export const PackagePage = () => {
   return (
     <>
       <Crumbs items={[[d.kind === 'domestic' ? 'India' : 'International', `/holidays/${d.kind}`], [d.name, url.dest(d)], [p.name]]} />
-      <PageHead title={p.name} photo={p.photo} alt={d.name}>
+      <PageHead title={p.name} photo={d.hero && d.hero.startsWith('w-') ? d.hero : p.photo} alt={d.name} video={d.hero?.startsWith('w-') ? d.videoLink || undefined : undefined}>
         <p className="lead">{duration(p)} in {d.name}</p>
         <p className="price big"><span>from</span> {inr(p.price)}<small>per person. EMI available.</small></p>
         <p className="head-cta"><a className="btn" href={biz.wa(`Hi Royal Tourism, I am interested in the ${p.name} package (${duration(p)}, from ${inr(p.price)}).`)} target="_blank" rel="noopener">Ask about this trip</a><a href={biz.tel}>Call {biz.phone}</a></p>
@@ -110,7 +112,7 @@ export const WhenToGo = () => {
   )
   const good = c.destinations.filter(d => d.months.includes(m))
   return (
-    <><Crumbs items={[['When to go', '/when-to-go'], [MONTHS[m - 1]]]} /><PageHead title={`Best places to visit in ${MONTHS[m - 1]}`}><p className="lead">{good.length} places we would happily send you to in {MONTHS[m - 1]}, {good.filter(d => d.kind === 'domestic').length} in India and {good.filter(d => d.kind === 'international').length} abroad.</p></PageHead>
+    <><Crumbs items={[['When to go', '/when-to-go'], [MONTHS[m - 1]]]} /><PageHead title={`Best places to visit in *${MONTHS[m - 1]}*`}><p className="lead">{good.length} places we would happily send you to in {MONTHS[m - 1]}, {good.filter(d => d.kind === 'domestic').length} in India and {good.filter(d => d.kind === 'international').length} abroad.</p></PageHead>
       <div className="wrap"><DestGrid items={good} /><h2 className="other">Another month</h2>{links}</div><Enquiry title={`Plan a ${MONTHS[m - 1]} trip`} /></>
   )
 }
